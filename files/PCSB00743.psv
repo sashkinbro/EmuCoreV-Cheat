@@ -43,26 +43,26 @@ $0000 00000000 00000000
 # --- Added from the GBAtemp VitaCheat/FinalCheat Database thread ---
 # Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/post-10570147
 # Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/post-9954708
-_V0 Hold X to Fly [restart game and try again]
+_V0 Hold X to Fly [alt]
 $B200 00000001 00000000
 $C201 00000001 00004000
 $3202 001C6E1C 00000D3C
 $0000 00000000 000000D0
 $0000 00000000 4190BABE
 
-_V0 inf.HP [restart game and try again]
+_V0 inf.HP [alt]
 $B200 00000001 00000000
 $3202 00014910 000001C4
 $0000 00000000 0000040C
 $0000 00000000 41800000
 
-_V0 inf.Magic [restart game and try again]
+_V0 inf.Magic [alt]
 $B200 00000001 00000000
 $3102 00014910 000001C4
 $0000 00000000 000006FC
 $0000 00000000 0000004D
 
-_V0 inf.max Money [restart game and try again]
+_V0 inf.max Money [alt]
 $B200 00000001 00000000
 $3202 00014910 000001C4
 $0000 00000000 00000700

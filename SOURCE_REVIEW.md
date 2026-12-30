@@ -5,11 +5,11 @@ Packs from nine more public repositories were compared with the catalog and join
 | | Before | After |
 | --- | ---: | ---: |
 | Packs | 676 | 951 |
-| Usable cheat blocks | 7,917 | 14,789 |
+| Usable cheat blocks | 7,917 | 14,792 |
 
 - 379 packs did not change, 297 got more cheats, 275 are new. No pack was dropped.
 - `Vita3K/vita3k-patches` and `PSFiles/vitacheat` contain nearly everything the older collections have; those were used for games and game versions missing in both.
-- Not taken: 49 cheats with incomplete or unreadable code lines, 2 with an unknown operation, 11 nudity cheats, and 26 older codes of cheats the catalog already has.
+- Not taken: 49 cheats with incomplete or unreadable code lines, 2 with an unknown operation, 6 nudity cheats, and 26 older codes of cheats the catalog already has.
 - `rinCheat` was not used: its codes state no game version and two of its games cannot be named with certainty.
 - `PCSB00503.psv` was not UTF-8 and is now.
 
