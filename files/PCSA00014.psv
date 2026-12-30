@@ -1,3 +1,4 @@
+# Additional Authors: nolberto82
 # Title: Unit 13
 # ID: PCSA00014
 # Region: US
@@ -92,3 +93,34 @@ $0000 00000000 43480000
 _V0 inf.HP Mission 36
 $3201 820505A4 000014A4
 $0000 00000000 43480000
+
+# --- added from Vita3K/vita3k-patches ---
+
+# --- Added from the GBAtemp VitaCheat/FinalCheat Database thread ---
+# Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/post-9273598
+_V0 Game Speed 3x
+$B200 00000001 00000000
+$0200 00040FE0 00000000
+
+_V0 inf.HP
+$3201 820505A4 00000DC4
+$3300 00000000 42C80000
+$3201 820505A4 00000F04
+$3300 00000000 43050000
+
+_V0 inf.Ammo
+$3001 820ED43C 000006BC
+$3300 00000000 0000001E
+$3001 820ED508 000000DC
+$3300 00000000 00000001
+
+_V0 Stealth
+$3201 820505A4 000008C4
+$3300 00000000 00000000
+
+# --- added from liuyingsong168/PSVita-Cheat-Files ---
+
+_V0 Invincibility Hold L [Note 1]
+$0200 82120358 00000001
+$C201 00000001 00000100
+$0200 82120358 00000000

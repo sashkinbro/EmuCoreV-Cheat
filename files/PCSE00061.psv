@@ -1,3 +1,4 @@
+# Additional Authors: Smoker1
 
 # Title: LEGO Batman 2 DC Super Heroes EU-US
 # ID: PCSB00133 - PCSB00135 - PCSE00061 
@@ -36,5 +37,38 @@ _V0 X Cpu-Player 0-7
 $B200 00000001 00000000
 $0000 00032B78 00000006
 
+# --- added from Vita3K/vita3k-patches ---
 
+# --- Added from the GBAtemp VitaCheat/FinalCheat Database thread ---
+# Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/post-10096027
+_V0 Game Speed 2x [alt]
+$B200 00000001 00000000
+$3101 00000854 000007AC
+$0000 00000000 00000000
 
+_V0 Infinite Studs
+$B200 00000001 00000000
+$3201 00000C3C 00000D98
+$0000 00000000 0076ADF1
+
+_V0 Infinite Hearts [alt]
+$B200 00000001 00000000
+$3202 00000030 00000C14
+$0000 00000000 00000114
+$0000 00000000 3C0000C8
+
+_V0 Moon Jump (Hold X) [alt]
+$B200 00000001 00000000
+$C201 00000001 00004000
+$3002 00000030 00000C14
+$0000 00000000 00000263
+$0000 00000000 000000BE
+
+# --- added from liuyingsong168/PSVita-Cheat-Files ---
+
+_V0 1,000,000,000 LEGO Studs
+$0200 811B1B30 05F5E0FF
+
+_V0 Inf Health
+$3201 8117FC24 00000114
+$3300 00000000 3C0000C8

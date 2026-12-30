@@ -1,3 +1,4 @@
+# Additional Authors: tomberyx, Udaius
 # Title: Final Fantasy X-2 HD Remastered
 # ID: PCSB00394
 # Region: EU
@@ -205,4 +206,78 @@ $0200 82585A0C 00000000
 _V0 Steuerung Invert
 $0000 81DBBF40 00000001
 
+# --- added from Vita3K/vita3k-patches ---
 
+# --- Added from the GBAtemp VitaCheat/FinalCheat Database thread ---
+# Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/post-8984734
+# Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/post-8987220
+# Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/post-9868274
+_V0 Instant Fight
+$0200 81DDF808 00000000
+
+_V0 Teleport to XX  [021-XXX]
+$0200 82585950 000000B6 #change 0B6
+
+_V0 Zoom IN-OUT [only for adults]
+$0200 82712632 00004300 #change 300
+
+_V0 Instand Destination list [Ship]
+$0200 82585950 00F4011D
+
+# --- added from liuyingsong168/PSVita-Cheat-Files ---
+
+_V0 Max Gil
+$0200 8258D128 05F5E0FF
+
+_V0 Have 99 of All Items
+$4101 8258D290 00002000
+$0044 00000002 00000001
+$4001 8258D490 00000063
+$0044 00000001 00000000
+
+_V0 All Dresspheres Unlocked
+$4001 8258D15D 00000001
+$000F 00000001 00000000
+$0200 8258D16E 01000001
+$0100 8258D178 00000101
+
+_V0 Have 90 of All Accessories
+$4101 8258D5D0 00009000
+$0080 00000002 00000001
+$4001 8258D6D0 0000005A
+$0080 00000001 00000000
+
+_V0 All Garment Grids Unlocked
+$4001 8258D154 000000FF
+$0008 00000001 00000000
+
+_V0 All Abilities Learned
+$4101 8258E6BE 000003E7
+$1DFF 00000002 00000000
+
+_V0 Unlock Dresspheres Debug (YRP)
+$4001 8258DB3E 000000FF
+$0003 00000080 00000000
+
+_V0 Max Level YRP
+$0200 8258DB14 00149AB2
+$0200 8258DB94 001310C8
+$0200 8258DC14 0011D967
+
+_V0 Max HP/MP Permanent (YRP)
+$4201 8258DB04 0001869F
+$0003 00000080 00000000
+$4101 8258DB08 0000270F
+$0003 00000080 00000000
+
+_V0 Max Stats Permanent (YRP)
+$4201 8258DB0C FFFFFFFF
+$0003 00000080 00000000
+$4201 8258DB10 FFFFFFFF
+$0003 00000080 00000000
+
+_V0 Brother with only Zanmato [Note 1]
+$4201 82592EC0 40A440A4
+$0004 00000004 00000000
+$0100 8258E2B6 0000500C
+$0000 8258E2B8 0000003D

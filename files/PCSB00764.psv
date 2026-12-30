@@ -1,3 +1,4 @@
+# Additional Authors: Smoker1
 # Title: LEGO Marvel's Avengers
 # ID: PCSB00764
 # Region: EU
@@ -39,3 +40,12 @@ $B200 00000001 00000001
 $C201 00000001 00000200
 $0000 001107B0 00000000
 
+# --- added from liuyingsong168/PSVita-Cheat-Files ---
+
+_V0 99990 LEGO Studs
+$3201 844F899C 00000050
+$3300 00000000 00018696
+
+_V0 Inf Health-NOT YET
+$3201 00000000 00000000
+$3300 00000000 0000007D

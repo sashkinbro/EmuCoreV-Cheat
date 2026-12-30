@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-10-08T12:52:24+00:00",
-  "sourceCommit": "bb8158a1c696914a8ea2299889d42ab9a57a3ab2",
-  "packCount": 676,
-  "blockCount": 7917,
+  "generatedAt": "2026-12-30T11:01:53+00:00",
+  "sourceCommits": {
+    "vitacheat-db": "bb8158a1c696914a8ea2299889d42ab9a57a3ab2",
+    "vita3k-patches": "29310600ce67a82ad9722564c9a9bb07a32185e3",
+    "psfiles-vitacheat": "e07865da90a01c7702b4eb5f9e9636a83715403f",
+    "psvita-cheat-files": "00d7e3530a9420d9c31857fabe3116b54f430ce8",
+    "vitacheat-database-shumnot": "a394316be0fe7b233b49b7ba22f14fae56a1b9c8",
+    "vitacheat-nolberto82": "12c3794d8d2200ade39a788a1f00fbbe50b2cebc",
+    "vitacheat-vaass95": "572df1fc2ea7166b57db208c5a83475bfe34f717",
+    "vita-cheats-402144456": "7620fb2a634fef2e1ad4dd565da90d176714d20e",
+    "p5d-autoplay-kaimeng114514": "296b63877f7b105609e3ebe9a5b69db1419903ad",
+    "terraria-gabbott507": "574e226ce9c5a2f3691b4c24a3ea11d5b1a3430a"
+  },
+  "packCount": 951,
+  "blockCount": 14789,
   "skipped": []
 }

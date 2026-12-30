@@ -16,9 +16,10 @@ Contents
 --------
 
 - `cheats.json` - schema version 1 catalog used by EmuCoreV.
-- `files/<TITLEID>.psv` - packs sourced from the pinned upstream revision;
-  Git stores them with LF line endings.
-- `sources.json` - source attribution and the exact input revision.
+- `files/<TITLEID>.psv` - the packs; `-v100` and `-other` variants hold the cheats
+  for another version of the game. Git stores them with LF line endings.
+- `sources.json` - the sources with their exact revisions.
+- `pack-sources.json` - which sources every pack was made from.
 - `schemas/cheat-catalog.schema.json` - public catalog contract.
 - `scripts/build_catalog.py` - regenerates `cheats.json` and
   `build-report.json` from `files/`.
@@ -28,22 +29,33 @@ Contents
 - `.gitattributes` - keeps published `*.psv` packs on LF. Catalog SHA-256
   hashes use this LF-canonical form so builds stay stable across checkouts.
 
-Source and attribution
-----------------------
+Sources and attribution
+-----------------------
 
-The pack text comes from the `db/` folder of
-[r0ah/vitacheat](https://github.com/r0ah/vitacheat) at commit
-`bb8158a1c696914a8ea2299889d42ab9a57a3ab2`. That repository is the community
-database for the FinalCheat/VitaCheat plugins; each pack starts with the game
-title, region, version, code authors and original sources, and those headers
-are preserved unchanged.
+The packs are collected from public VitaCheat/FinalCheat repositories. The
+base is the `db/` folder of [r0ah/vitacheat](https://github.com/r0ah/vitacheat);
+newer and additional packs come from
+[Vita3K/vita3k-patches](https://github.com/Vita3K/vita3k-patches),
+[PSFiles/vitacheat](https://github.com/PSFiles/vitacheat) and several smaller
+collections. `sources.json` lists every source with its exact commit, and
+`pack-sources.json` says for every pack which of them it was made from.
 
-The upstream repository publishes no blanket open-source license for the cheat
-data, so this catalog does not relicense it. It preserves the pack text,
-headers, author credits and source notes while Git normalizes line endings to
-LF. Every catalog entry records the pinned per-file source URL. If a code
-author asks for a pack to be removed, it will be removed from `files/` and
-`cheats.json`.
+How packs of the same game are joined:
+
+- One pack per game and game version. Cheats for another version of the game are
+  a pack of their own (`PCSB00049-v100.psv`), a pack whose version nobody wrote
+  down is called `-other`.
+- The same code is kept once. A cheat with a known name but other code is added
+  under the same name with a note in brackets, such as `[alt]`.
+- Cheats taken from another source stand at the end of the pack under a
+  `--- added from ... ---` comment and are off by default.
+- Codes that the emulator cannot run (incomplete lines, unknown types) are not
+  taken.
+
+None of the sources publishes a license for the cheat texts, so this catalog
+does not relicense them. It keeps the headers, author credits and source notes.
+If a code author asks for a pack to be removed, it will be removed from `files/`
+and `cheats.json`.
 
 Pack format
 -----------
@@ -96,9 +108,10 @@ Adding a pack
 -------------
 
 1. Drop the pack into `files/` named after the title id (`PCSA00147.psv`).
-2. Run `python scripts/build_catalog.py`.
-3. Run `python scripts/validate_catalog.py`.
-4. Commit both the pack and the regenerated catalog.
+2. Add its source to `pack-sources.json` (and to `sources.json` if it is new).
+3. Run `python scripts/build_catalog.py`.
+4. Run `python scripts/validate_catalog.py`.
+5. Commit both the pack and the regenerated catalog.
 
 Keep the original header comments of the pack; they are the attribution that
 the catalog entry and the app display.

@@ -1,3 +1,4 @@
+# Additional Authors: 本文由萌新投稿
 # ID: PCSH00003
 # Title: Dynasty Warriors Next / Shin Sangoku Musou Next
 # Region: ASiA (Chinese Language)
@@ -118,3 +119,29 @@ $0200 869760DA 00004254
 
 _V0 Small Game Strategy Time Up
 $0200 85D6A342 000046E6
+
+# --- added from nolberto82/vitacheat ---
+
+_V0 Current Military Commander Max ATK (Battle)
+$3203 81387F80 00000008
+$3200 00000000 00000000
+$3200 00000000 00000618
+$3300 00000000 7F7F0000
+
+_V0 Current Military Commander Max DEF (Battle)
+$3203 81387F80 00000008
+$3200 00000000 00000000
+$3200 00000000 0000061C
+$3300 00000000 7F7F0000
+
+_V0 Current Military Commander Max AGI (Battle)
+$3203 81387F80 00000008
+$3200 00000000 00000000
+$3200 00000000 00000620
+$3300 00000000 7F7F0000
+
+_V0 Current Military Commander Max Jump (Battle)
+$3203 81387F80 00000008
+$3200 00000000 00000000
+$3200 00000000 00000628
+$3300 00000000 7F7F0000

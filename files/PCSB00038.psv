@@ -1,3 +1,4 @@
+# Additional Authors: Smoker1
 # Title: Urban Trial Freestyle
 # ID: PCSB00038
 # Region: EU
@@ -288,3 +289,14 @@ $0000 00000000 00000000
 
 _V0 -------------------
 $0000 00000000 00000000
+
+# --- added from liuyingsong168/PSVita-Cheat-Files ---
+
+_V0 $999,999
+$0200 813B4DD4 497423F0
+
+_V0 0 Crashes
+$0200 89B36860 00000000
+
+_V0 Inf Time 20Sec Passed
+$0200 89B3685C 41A6424D

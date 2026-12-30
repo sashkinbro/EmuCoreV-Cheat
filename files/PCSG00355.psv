@@ -9,3 +9,9 @@
 
 _V0 自动演奏
 $A100 8107A1CA 0000BF00
+
+# --- added from PSFiles/vitacheat ---
+
+_V0 AUTO PLAY
+$B200 00000000 00000000
+$A100 0007A1CA 0000BF00

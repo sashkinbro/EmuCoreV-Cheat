@@ -1,3 +1,4 @@
+# Additional Authors: Yohiki
 # Title: HTR+ Slot Car Simulation
 # ID: PCSE00551
 # Region: US
@@ -26,3 +27,30 @@ $3203 827D9028 0000000C
 $0000 00000000 00000034
 $0000 00000000 00000018
 $0000 00000000 00000000
+
+# --- added from Vita3K/vita3k-patches ---
+
+# --- Added from the GBAtemp VitaCheat/FinalCheat Database thread ---
+# Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/post-9948994
+_V0 Max Money
+$B200 00000000 00000000
+$3201 00604718 00000057
+$3300 00000000 FFFFFFFF
+
+# --- added from liuyingsong168/PSVita-Cheat-Files ---
+
+_V0 Car Type [0-13]
+$3201 8380F94C 00000010
+$3300 00000000 00000013
+
+_V0 Engine Type [0-5]
+$3201 8380F94C 00000030
+$3300 00000000 00000005
+
+_V0 Chassis Type [0-5]
+$3201 8380F94C 0000001C
+$3300 00000000 00000005
+
+_V0 Wheel Type [0-5]
+$3201 8380F94C 00000020
+$3300 00000000 00000005

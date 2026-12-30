@@ -1,3 +1,4 @@
+# Additional Authors: dask
 # Title: Titan Souls
 # ID: PCSE00597
 # Region: US
@@ -60,3 +61,12 @@ $0000 00000000 00000000
 
 _V0 Do not activate codes permanent.
 $0000 00000000 00000000
+
+# --- added from liuyingsong168/PSVita-Cheat-Files ---
+
+_V0 Walk Through Wall//穿墙 [Note 1]
+$A200 8117DBEE 809BF040
+$A200 8117DF9E 809BF040
+
+_V0 God Mode//无敌
+$A100 81171CA4 0000BF00

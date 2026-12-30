@@ -31,3 +31,23 @@ $3203 84E5FDD8 000001CC
 $0000 00000000 00000018
 $0000 00000000 00000018
 $0000 00000000 00012FD1
+
+# --- added from Vita3K/vita3k-patches ---
+
+# --- Added from the GBAtemp VitaCheat/FinalCheat Database thread ---
+# Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/post-9360469
+_V0 999 HP All
+$3201 852E8B58 00000008
+$3300 00000000 000003E7
+
+_V0 999 Base All
+$3201 852E8B58 0000000C
+$3300 00000000 4478C000
+
+_V0 999 Strength
+$3201 852E8B58 00000018
+$3300 00000000 41A00000
+
+_V0 999 Strength [alt]
+$3201 8761F1C8 00000238
+$3300 00000000 41A00000

@@ -13,9 +13,31 @@ import json
 import re
 from pathlib import Path
 
-from build_catalog import canonical_pack_bytes
+from build_catalog import BLOCK_RE, _is_native_code_line, canonical_pack_bytes, load_sources
 
 TITLE_ID_RE = re.compile(r"^[A-Z]{4}\d{5}$")
+
+
+def repeated_cheats(text: str) -> list[str]:
+    """Names of cheats that stand twice in one pack with the same name and the same code."""
+    blocks: list[tuple[str, list[str]]] = []
+    for raw in text.splitlines():
+        line = raw.strip()
+        if BLOCK_RE.match(line):
+            blocks.append((line[3:].strip(), []))
+        elif blocks and _is_native_code_line(line):
+            blocks[-1][1].append(" ".join(line.upper().split()[:3]))
+    seen: set[tuple[str, tuple[str, ...]]] = set()
+    repeated = []
+    for name, code in blocks:
+        # Headings and notes carry a code of zeros only; they may repeat.
+        if not any(re.search(r"[1-9A-F]", line) for line in code):
+            continue
+        key = (name.lower(), tuple(code))
+        if key in seen:
+            repeated.append(name)
+        seen.add(key)
+    return repeated
 
 
 def main() -> int:
@@ -39,6 +61,11 @@ def main() -> int:
         problems.append("entries must be a non-empty array")
         entries = []
 
+    try:
+        sources, pack_sources = load_sources(Path(args.files).resolve().parent)
+    except (OSError, ValueError, KeyError) as error:
+        problems.append(f"sources cannot be read: {error}")
+        sources, pack_sources = {}, {}
     ids: set[str] = set()
     pack_paths: set[str] = set()
     for entry in entries:
@@ -68,6 +95,18 @@ def main() -> int:
             problems.append(f"{title_id}: duplicate packPath: {pack_path}")
         pack_paths.add(pack_path)
 
+        origins = pack_sources.get(pack_file.name)
+        if not origins or any(origin.get("source") not in sources for origin in origins):
+            problems.append(f"{pack_file.name}: pack-sources.json does not say where it comes from")
+
+        try:
+            text = pack_file.read_bytes().decode("utf-8-sig")
+        except UnicodeDecodeError:
+            problems.append(f"{pack_file.name}: not UTF-8")
+            continue
+        for name in repeated_cheats(text):
+            problems.append(f"{pack_file.name}: the cheat {name!r} stands there twice")
+
         digest = hashlib.sha256(canonical_pack_bytes(pack_file.read_bytes())).hexdigest()
         if entry.get("sha256") != digest:
             problems.append(f"{title_id}: sha256 mismatch")
@@ -79,6 +118,10 @@ def main() -> int:
     missing = on_disk - pack_paths
     if missing:
         problems.append(f"packs not in catalog: {', '.join(sorted(missing))}")
+
+    unused = set(pack_sources) - {Path(path).name for path in on_disk}
+    if unused:
+        problems.append(f"pack-sources.json names missing packs: {', '.join(sorted(unused))}")
 
     if problems:
         for problem in problems:

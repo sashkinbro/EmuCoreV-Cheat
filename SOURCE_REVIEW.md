@@ -1,3 +1,20 @@
+# Source review — 2026-12-30
+
+Packs from nine more public repositories were compared with the catalog and joined to it (see `sources.json` for the commits).
+
+| | Before | After |
+| --- | ---: | ---: |
+| Packs | 676 | 951 |
+| Usable cheat blocks | 7,917 | 14,789 |
+
+- 379 packs did not change, 297 got more cheats, 275 are new. No pack was dropped.
+- `Vita3K/vita3k-patches` and `PSFiles/vitacheat` contain nearly everything the older collections have; those were used for games and game versions missing in both.
+- Not taken: 49 cheats with incomplete or unreadable code lines, 2 with an unknown operation, 11 nudity cheats, and 26 older codes of cheats the catalog already has.
+- `rinCheat` was not used: its codes state no game version and two of its games cannot be named with certainty.
+- `PCSB00503.psv` was not UTF-8 and is now.
+
+The cheats were checked for form, not for effect: whether a code works is not verified by this review.
+
 # Source review — 2026-10-08
 
 The existing 676 packs were compared to the pinned `r0ah/vitacheat` input and its current `master`. The filenames and text match after newline normalization; that source supplies no additional pack in this review.

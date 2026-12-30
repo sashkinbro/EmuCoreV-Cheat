@@ -62,7 +62,7 @@
           },
           "packPath": {
             "type": "string",
-            "pattern": "^files/[A-Z]{4}[0-9]{5}\\.psv$"
+            "pattern": "^files/[A-Z]{4}[0-9]{5}(-[a-z0-9-]+)?\\.psv$"
           },
           "sha256": {
             "type": "string",

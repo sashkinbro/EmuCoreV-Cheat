@@ -6,6 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_catalog
+import validate_catalog
 
 
 class BuildCatalogTests(unittest.TestCase):
@@ -71,6 +72,39 @@ class BuildCatalogTests(unittest.TestCase):
             _, block_count = build_catalog.parse_pack(pack)
 
         self.assertEqual(1, block_count)
+
+    def _entry(self, text, name="PCSA00008.psv", variant="", **more):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            pack = Path(temporary_directory) / name
+            pack.write_bytes(text.encode("utf-8"))
+            return build_catalog.build_entry(pack, "PCSA00008", variant, **more)
+
+    def test_comments_between_cheats_do_not_change_the_header(self):
+        entry = self._entry(
+            "# Title: Game\n# Version: 1.02\n# Code Author: A\n# Additional Authors: B, C\n"
+            "_V0 One\n$0200 81000000 00000001\n# Version: 9.99\n# Title: Wrong\n_V0 Two\n$0200 81000004 00000001\n"
+        )
+        self.assertEqual(("Game", "1.02", "A, B, C", 2),
+                         (entry["title"], entry["version"], entry["authors"], entry["blockCount"]))
+
+    def test_version_variant_keeps_the_title_and_placeholders_are_no_version(self):
+        text = "# Title: Game\n# Version: #.##\n_V0 One\n$0200 81000000 00000001\n"
+        self.assertEqual(("Game", ""), tuple(self._entry(text, variant="v100")[key] for key in ("title", "version")))
+        self.assertEqual("Game (MP)", self._entry(text, variant="mp")["title"])
+
+    def test_entry_names_every_source_and_links_the_first(self):
+        sources = {"a": {"name": "First", "url": "https://github.com/x/y", "commit": "c1"},
+                   "b": {"name": "Second", "url": "https://github.com/z/w", "commit": "c2"}}
+        entry = self._entry("_V0 One\n$0200 81000000 00000001\n", sources=sources,
+                            origins=[{"source": "a", "path": "db/A (Mai).psv"}, {"source": "b", "path": "b.psv"}])
+        self.assertEqual("First, Second", entry["sourceName"])
+        self.assertEqual("https://github.com/x/y/blob/c1/db/A%20%28Mai%29.psv", entry["sourceUrl"])
+
+    def test_the_same_cheat_twice_is_found_and_headings_may_repeat(self):
+        text = ("_V0 ----\n$0000 00000000 00000000\n_V0 Gold\n$0200 81000000 00000001\n_V0 ----\n"
+                "$0000 00000000 00000000\n_V0 Gold\n$0200 81000004 00000001\n")
+        self.assertEqual([], validate_catalog.repeated_cheats(text))
+        self.assertEqual(["Gold"], validate_catalog.repeated_cheats(text + "_V0 Gold\n$0200  81000000 00000001\n"))
 
 
 if __name__ == "__main__":

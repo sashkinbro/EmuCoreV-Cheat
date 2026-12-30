@@ -1,20 +1,18 @@
 EmuCoreV Cheat Catalog - attribution and licensing
 ==================================================
 
-The .psv packs in files/ come from the db/ folder of
+The .psv packs in files/ come from public VitaCheat/FinalCheat repositories.
+sources.json lists all of them with the exact commits; pack-sources.json says
+for every pack where its cheats were taken from.
 
-    https://github.com/r0ah/vitacheat
-    commit bb8158a1c696914a8ea2299889d42ab9a57a3ab2
+None of these repositories publishes a license for the cheat data it collects.
+Therefore:
 
-That repository is the community database for the FinalCheat/VitaCheat
-plugins. It publishes no LICENSE file and no blanket open-source license for
-the cheat data it collects. Therefore:
-
-- The catalog does not relicense the packs. It preserves their text and
+- The catalog does not relicense the packs. It preserves their codes and
   original header comments (title, region, version, code authors, original
   sources); Git normalizes line endings to LF.
-- Every entry in cheats.json records the sourceUrl of the exact upstream file
-  and the sourceName of the database.
+- Every entry in cheats.json records the sourceUrl of the main upstream file
+  and the names of all its sources.
 - The pack contents belong to the code authors credited inside each pack. The
   catalog only groups them by title id so the emulator can find them.
 

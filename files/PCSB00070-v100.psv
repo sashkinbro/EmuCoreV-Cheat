@@ -1,0 +1,40 @@
+# ID: PCSB00070
+# Title: Ultimate Marvel vs. Capcom 3
+# Region: EUR
+# Version: 1.00
+# Type: Unknown
+# Code Author: optantic + eco95
+# Source: https://github.com/r0ah/vitacheat/blob/master/db/PCSB00070.psv
+# Note:
+#  - もま篮:  PSVITA CHEAT  [QQ﹛よ竤: 647061393]  : 狥(Finalcheat), 攫瞶(FULLCODES)  
+#  - 碙篴稰谅:  иρ畍 (ioritree畍 & optantic畍)
+#  - 碙篴稰谅:  Baga, cell9, enler, 采μ逗, GAMES24, Rinnegatamante
+#  - 疭稰谅:  и狟ね (や糃 & 痷纒 & Alex Wang)
+
+ _V0 Player pointer 99999999
+$0200 898DA2F4 05F5E0FF
+
+_V0 P1 Inf HP 
+$D006 81A850AF 00000089
+$3202 81A850AC 00000054
+$3200 00000000 00001C94
+$3300 00000000 00002710
+$3202 81A850AC 00000054
+$3200 00000000 00001C98
+$3300 00000000 460CA000
+
+_V0 P1 Inf Super
+$3201 81A850AC 0000007C
+$3300 00000000 47435000
+
+_V0 P1 Inf X-factor
+$3201 81A850AC 000002B0
+$3300 00000000 00000001
+
+_V0 CPU No super
+$3201 81A850AC 0000030C
+$3300 00000000 00000000
+
+_V0 CPU No X-factor
+$3201 81A850AC 00000540
+$3300 00000000 00000001

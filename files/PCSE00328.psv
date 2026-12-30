@@ -32,3 +32,12 @@ $3202 00005290 00000334
 $0000 00000000 00000234
 $0000 00000000 00000000
 
+# --- added from Vita3K/vita3k-patches ---
+
+# --- Added from the GBAtemp VitaCheat/FinalCheat Database thread ---
+# Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/post-10040528
+_V0 inf.HP [alt]
+$B200 00000001 00000000
+$3002 00005290 00000334
+$0000 00000000 00000234
+$0000 00000000 00000007

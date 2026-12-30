@@ -1,3 +1,4 @@
+# Additional Authors: Retroboy
 # Title: Ratchet & Clank 3
 # ID: PCSF00486
 # Region: EU
@@ -110,3 +111,17 @@ $0200 81816508 000BDE31
 
 _V0 inf.Ammo Mini-Game
 $0200 81A0E9B8 0000000E
+
+# --- added from liuyingsong168/PSVita-Cheat-Files ---
+
+_V0 Infinite/Max Health
+$0100 81A0F700 000003E7
+
+_V0 Infinite/Max Bolts
+$0200 81816508 3B9AC9FF
+
+_V0 Infinite Jump
+$C203 00000001 00004000
+$0200 81A0D21C FFFF0000
+$C203 00000001 00000000
+$0200 81A0D21C 00000000

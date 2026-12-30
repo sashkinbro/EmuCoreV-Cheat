@@ -10,6 +10,87 @@
       "rawUrl": "https://raw.githubusercontent.com/r0ah/vitacheat/bb8158a1c696914a8ea2299889d42ab9a57a3ab2/db/",
       "license": "Upstream terms; no blanket open-source license published",
       "notes": "The db/ folder of the pinned revision holds 676 per-title .psv packs for the FinalCheat/VitaCheat plugins. No LICENSE file is published in the upstream repository, so this catalog keeps the original pack bytes untouched and records the exact commit, per-file source URL and author header of every pack. Attribution stays with the original code authors listed in each pack."
+    },
+    {
+      "id": "vita3k-patches",
+      "name": "Vita3K patches",
+      "author": "nishinji and the VitaCheat code contributors",
+      "url": "https://github.com/Vita3K/vita3k-patches",
+      "commit": "29310600ce67a82ad9722564c9a9bb07a32185e3",
+      "license": "Upstream terms; no license published for the cheat texts",
+      "notes": "The cheat/ folder: 854 packs, a newer collection of the same community database."
+    },
+    {
+      "id": "psfiles-vitacheat",
+      "name": "VitaCheat merged",
+      "author": "PSFiles and the VitaCheat code contributors",
+      "url": "https://github.com/PSFiles/vitacheat",
+      "commit": "e07865da90a01c7702b4eb5f9e9636a83715403f",
+      "license": "Upstream terms; no license published for the cheat texts",
+      "notes": "The db/ folder: 832 packs, a merge of the community database with later forum codes."
+    },
+    {
+      "id": "psvita-cheat-files",
+      "name": "PSVita Cheat Files",
+      "author": "liuyingsong168 and the VitaCheat code contributors",
+      "url": "https://github.com/liuyingsong168/PSVita-Cheat-Files",
+      "commit": "00d7e3530a9420d9c31857fabe3116b54f430ce8",
+      "license": "Upstream terms; no license published for the cheat texts",
+      "notes": "Older packs, used for games and game versions the newer collections lack."
+    },
+    {
+      "id": "vitacheat-database-shumnot",
+      "name": "VitaCheatDatabase",
+      "author": "ShumnoT and the VitaCheat code contributors",
+      "url": "https://github.com/ShumnoT/VitaCheatDatabase",
+      "commit": "a394316be0fe7b233b49b7ba22f14fae56a1b9c8",
+      "license": "Upstream terms; no license published for the cheat texts",
+      "notes": "Older packs, most without a game version."
+    },
+    {
+      "id": "vitacheat-nolberto82",
+      "name": "VitaCheat database (nolberto82)",
+      "author": "nolberto82 and the VitaCheat code contributors",
+      "url": "https://github.com/nolberto82/vitacheat",
+      "commit": "12c3794d8d2200ade39a788a1f00fbbe50b2cebc",
+      "license": "Upstream terms; no license published for the cheat texts",
+      "notes": "Early state of the community database."
+    },
+    {
+      "id": "vitacheat-vaass95",
+      "name": "VitaCheat database (vaass95)",
+      "author": "vaass95 and the VitaCheat code contributors",
+      "url": "https://github.com/vaass95/vitacheat",
+      "commit": "572df1fc2ea7166b57db208c5a83475bfe34f717",
+      "license": "Upstream terms; no license published for the cheat texts",
+      "notes": "Partial state of the community database."
+    },
+    {
+      "id": "vita-cheats-402144456",
+      "name": "vita-cheats",
+      "author": "402144456",
+      "url": "https://github.com/402144456/vita-cheats",
+      "commit": "7620fb2a634fef2e1ad4dd565da90d176714d20e",
+      "license": "Upstream terms; no license published for the cheat texts",
+      "notes": "Codes for three games; only the .psv texts are used."
+    },
+    {
+      "id": "p5d-autoplay-kaimeng114514",
+      "name": "P5D autoplay code",
+      "author": "kaimeng114514",
+      "url": "https://github.com/kaimeng114514/p5d-psv-jp-autoplay-vitacheat-codes",
+      "commit": "296b63877f7b105609e3ebe9a5b69db1419903ad",
+      "license": "Upstream terms; no license published for the cheat texts",
+      "notes": "One code for PCSG01030 1.03."
+    },
+    {
+      "id": "terraria-gabbott507",
+      "name": "Terraria code",
+      "author": "gabbott507",
+      "url": "https://github.com/gabbott507/terraria-psvita-cheats",
+      "commit": "574e226ce9c5a2f3691b4c24a3ea11d5b1a3430a",
+      "license": "Upstream terms; no license published for the cheat texts",
+      "notes": "One code for PCSE00317."
     }
   ]
 }

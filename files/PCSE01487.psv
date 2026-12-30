@@ -19,3 +19,19 @@ $0200 82CB2C85 0000007F
 _V0 inf.Lives and Ammo
 $0200 82CB2C8E 99000090
 
+# --- added from Vita3K/vita3k-patches ---
+
+# --- Added from the GBAtemp VitaCheat/FinalCheat Database thread ---
+# Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/post-10196684
+# Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/post-9216925
+_V0 inf.HP [alt]
+$0000 82CB2C85 0000007F
+
+_V0 Invincible [alt]
+$0000 82BB2C7B 0000004B
+
+_V0 inf.HP [alt 2]
+$0200 82BB2C85 0000007F
+
+_V0 inf.Lives & Ammo
+$0200 82BB2C8E 99000090

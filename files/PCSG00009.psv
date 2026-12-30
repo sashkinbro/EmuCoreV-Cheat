@@ -1,3 +1,4 @@
+# Additional Authors: speedfly
 # Title: Tales of Innocence R
 # ID: PCSG00009
 # Region: Jap
@@ -130,3 +131,12 @@ $0200 8C34D338 40300000
 _V0 Conversation-[WalkWallsExperim]
 $0000 8AD472EC 00000000
 
+# --- added from liuyingsong168/PSVita-Cheat-Files ---
+
+_V0 金钱变动后最大//Change GALD Max
+$B200 00000000 00000000
+$A100 000DA412 0000E003
+
+_V0 战斗后GRADE最大//Grade Max after Battle
+$B200 00000000 00000000
+$A100 000DA446 0000E003

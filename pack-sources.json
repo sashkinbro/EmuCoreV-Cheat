@@ -1,0 +1,7076 @@
+{
+ "PCSA00008.psv": [
+  {
+   "path": "db/PCSA00008.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSA00008.psv",
+   "source": "psfiles-vitacheat"
+  },
+  {
+   "path": "PCSA00008.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSA00009-v100.psv": [
+  {
+   "path": "PCSA00009.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSA00009.psv": [
+  {
+   "path": "db/PCSA00009.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSA00011.psv": [
+  {
+   "path": "cheat/PCSA00011.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSA00011.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSA00012.psv": [
+  {
+   "path": "db/PCSA00012.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSA00014.psv": [
+  {
+   "path": "db/PCSA00014.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSA00014.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSA00014.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSA00029.psv": [
+  {
+   "path": "db/PCSA00029.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSA00065.psv": [
+  {
+   "path": "db/PCSA00065.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSA00068.psv": [
+  {
+   "path": "db/PCSA00068.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSA00069.psv": [
+  {
+   "path": "db/PCSA00069.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSA00080.psv": [
+  {
+   "path": "db/PCSA00080.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSA00080.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSA00086.psv": [
+  {
+   "path": "db/PCSA00086.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSA00086.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSA00097.psv": [
+  {
+   "path": "db/PCSA00097.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSA00098.psv": [
+  {
+   "path": "db/PCSA00098.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSA00109.psv": [
+  {
+   "path": "db/PCSA00109.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSA00109.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSA00109.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSA00115.psv": [
+  {
+   "path": "cheat/PCSA00115.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSA00116.psv": [
+  {
+   "path": "db/PCSA00116.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSA00126.psv": [
+  {
+   "path": "db/PCSA00126.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSA00126.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSA00127.psv": [
+  {
+   "path": "cheat/PCSA00127.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSA00133.psv": [
+  {
+   "path": "db/PCSA00133.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSA00147.psv": [
+  {
+   "path": "db/PCSA00147.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSA00151.psv": [
+  {
+   "path": "db/PCSA00151.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSA00151.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSA00151.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSA00152.psv": [
+  {
+   "path": "db/PCSA00152.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSA00152.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSA00156.psv": [
+  {
+   "path": "db/PCSA00156.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSA00156.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSA00490.psv": [
+  {
+   "path": "db/PCSA00490.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00027.psv": [
+  {
+   "path": "db/PCSB00027.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00031.psv": [
+  {
+   "path": "cheat/PCSB00031.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00032.psv": [
+  {
+   "path": "db/PCSB00032.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00038.psv": [
+  {
+   "path": "db/PCSB00038.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSB00038.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00040.psv": [
+  {
+   "path": "db/PCSB00040.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00040.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00041.psv": [
+  {
+   "path": "db/PCSB00041.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00041.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00048.psv": [
+  {
+   "path": "db/PCSB00048.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00048.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00049-v100.psv": [
+  {
+   "path": "PCSB00049.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00049.psv": [
+  {
+   "path": "db/PCSB00049.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00049.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00050.psv": [
+  {
+   "path": "db/PCSB00050.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00050.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00065.psv": [
+  {
+   "path": "db/PCSB00065.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00065.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00070-v100.psv": [
+  {
+   "path": "PCSB00070.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00070.psv": [
+  {
+   "path": "db/PCSB00070.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00079.psv": [
+  {
+   "path": "db/PCSB00079.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00079.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00089.psv": [
+  {
+   "path": "db/PCSB00089.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00089.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00097.psv": [
+  {
+   "path": "db/PCSB00097.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00097.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSB00097.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00098.psv": [
+  {
+   "path": "db/PCSB00098.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00103.psv": [
+  {
+   "path": "db/PCSB00103.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00106.psv": [
+  {
+   "path": "db/PCSB00106.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00106.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSB00106.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00109.psv": [
+  {
+   "path": "db/PCSB00109.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00114.psv": [
+  {
+   "path": "db/PCSB00114.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00115-v101.psv": [
+  {
+   "path": "PCSB00115.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00115.psv": [
+  {
+   "path": "db/PCSB00115.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00115.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00116.psv": [
+  {
+   "path": "db/PCSB00116.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00125.psv": [
+  {
+   "path": "db/PCSB00125.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSB00125.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00133.psv": [
+  {
+   "path": "db/PCSB00133.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSB00133.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00134.psv": [
+  {
+   "path": "db/PCSB00134.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00135.psv": [
+  {
+   "path": "db/PCSB00135.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00135.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00136.psv": [
+  {
+   "path": "cheat/PCSB00136.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00157.psv": [
+  {
+   "path": "db/PCSB00157.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00160.psv": [
+  {
+   "path": "db/PCSB00160.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00160.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00161.psv": [
+  {
+   "path": "db/PCSB00161.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00161.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSB00161.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00166.psv": [
+  {
+   "path": "cheat/PCSB00166.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00176.psv": [
+  {
+   "path": "db/PCSB00176.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00177.psv": [
+  {
+   "path": "db/PCSB00177.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00177.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00182.psv": [
+  {
+   "path": "db/PCSB00182.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00183.psv": [
+  {
+   "path": "db/PCSB00183.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00189.psv": [
+  {
+   "path": "db/PCSB00189.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00189.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00190.psv": [
+  {
+   "path": "db/PCSB00190.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00203.psv": [
+  {
+   "path": "db/PCSB00203.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00213.psv": [
+  {
+   "path": "db/PCSB00213.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSB00213.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00226-v100.psv": [
+  {
+   "path": "cheat/PCSB00226.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00226.psv": [
+  {
+   "path": "db/PCSB00226.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00231.psv": [
+  {
+   "path": "db/PCSB00231.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00239.psv": [
+  {
+   "path": "db/PCSB00239.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00242.psv": [
+  {
+   "path": "db/PCSB00242.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00244.psv": [
+  {
+   "path": "db/PCSB00244.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00245.psv": [
+  {
+   "path": "db/PCSB00245.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00264.psv": [
+  {
+   "path": "db/PCSB00264.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00273.psv": [
+  {
+   "path": "db/PCSB00273.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00275.psv": [
+  {
+   "path": "db/PCSB00275.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00291.psv": [
+  {
+   "path": "db/PCSB00291.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00294.psv": [
+  {
+   "path": "db/PCSB00294.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSB00294.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00296-v101.psv": [
+  {
+   "path": "PCSB00296.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00296.psv": [
+  {
+   "path": "db/PCSB00296.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00296.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSB00296.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00302.psv": [
+  {
+   "path": "db/PCSB00302.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00302.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00303.psv": [
+  {
+   "path": "db/PCSB00303.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00304.psv": [
+  {
+   "path": "db/PCSB00304.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00304.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00315.psv": [
+  {
+   "path": "db/PCSB00315.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSB00315.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00316.psv": [
+  {
+   "path": "db/PCSB00316.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00318.psv": [
+  {
+   "path": "db/PCSB00318.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00318.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00324.psv": [
+  {
+   "path": "db/PCSB00324.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00324.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00331.psv": [
+  {
+   "path": "db/PCSB00331.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00332.psv": [
+  {
+   "path": "db/PCSB00332.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00332.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00336.psv": [
+  {
+   "path": "db/PCSB00336.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00336.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00345.psv": [
+  {
+   "path": "db/PCSB00345.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00353.psv": [
+  {
+   "path": "db/PCSB00353.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00355.psv": [
+  {
+   "path": "db/PCSB00355.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00355.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00356.psv": [
+  {
+   "path": "db/PCSB00356.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00356.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00359.psv": [
+  {
+   "path": "db/PCSB00359.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00360.psv": [
+  {
+   "path": "db/PCSB00360.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00360.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00362.psv": [
+  {
+   "path": "cheat/PCSB00362.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00365.psv": [
+  {
+   "path": "db/PCSB00365.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00370.psv": [
+  {
+   "path": "db/PCSB00370.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00370.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00377.psv": [
+  {
+   "path": "db/PCSB00377.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00382.psv": [
+  {
+   "path": "db/PCSB00382.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00390.psv": [
+  {
+   "path": "db/PCSB00390.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00394.psv": [
+  {
+   "path": "db/PCSB00394.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00394.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSB00394.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00395.psv": [
+  {
+   "path": "db/PCSB00395.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00395.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00396.psv": [
+  {
+   "path": "db/PCSB00396.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00397.psv": [
+  {
+   "path": "db/PCSB00397.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00398.psv": [
+  {
+   "path": "cheat/PCSB00398.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00404.psv": [
+  {
+   "path": "cheat/PCSB00404.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00408.psv": [
+  {
+   "path": "db/PCSB00408.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00408.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00409.psv": [
+  {
+   "path": "db/PCSB00409.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00410.psv": [
+  {
+   "path": "cheat/PCSB00410.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00412.psv": [
+  {
+   "path": "cheat/PCSB00412.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00414.psv": [
+  {
+   "path": "db/PCSB00414.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00414.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00416-v100.psv": [
+  {
+   "path": "PCSB00416.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00416.psv": [
+  {
+   "path": "db/PCSB00416.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00416.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00419.psv": [
+  {
+   "path": "db/PCSB00419.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00419.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00420.psv": [
+  {
+   "path": "db/PCSB00420.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00420.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00428.psv": [
+  {
+   "path": "db/PCSB00428.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSB00428.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00429.psv": [
+  {
+   "path": "db/PCSB00429.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00429.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00432.psv": [
+  {
+   "path": "cheat/PCSB00432.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00433.psv": [
+  {
+   "path": "db/PCSB00433.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00433.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00437.psv": [
+  {
+   "path": "db/PCSB00437.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00437.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00453.psv": [
+  {
+   "path": "cheat/PCSB00453.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00455.psv": [
+  {
+   "path": "db/PCSB00455.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00455.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00471.psv": [
+  {
+   "path": "db/PCSB00471.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00473.psv": [
+  {
+   "path": "db/PCSB00473.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00473.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSB00473.psv",
+   "source": "vitacheat-nolberto82"
+  }
+ ],
+ "PCSB00474.psv": [
+  {
+   "path": "db/PCSB00474.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00474.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00481.psv": [
+  {
+   "path": "db/PCSB00481.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00483.psv": [
+  {
+   "path": "cheat/PCSB00483.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00487.psv": [
+  {
+   "path": "db/PCSB00487.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00489.psv": [
+  {
+   "path": "db/PCSB00489.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00496.psv": [
+  {
+   "path": "db/PCSB00496.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00497.psv": [
+  {
+   "path": "db/PCSB00497.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00497.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSB00497.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00499.psv": [
+  {
+   "path": "db/PCSB00499.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00500.psv": [
+  {
+   "path": "db/PCSB00500.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00500.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00503.psv": [
+  {
+   "path": "db/PCSB00503.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00504.psv": [
+  {
+   "path": "db/PCSB00504.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00507.psv": [
+  {
+   "path": "db/PCSB00507.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00508.psv": [
+  {
+   "path": "db/PCSB00508.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00508.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00509.psv": [
+  {
+   "path": "db/PCSB00509.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00509.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00513.psv": [
+  {
+   "path": "db/PCSB00513.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00515.psv": [
+  {
+   "path": "cheat/PCSB00515.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00520.psv": [
+  {
+   "path": "cheat/PCSB00520.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00550.psv": [
+  {
+   "path": "db/PCSB00550.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00550.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00553.psv": [
+  {
+   "path": "cheat/PCSB00553.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00554.psv": [
+  {
+   "path": "cheat/PCSB00554.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00557.psv": [
+  {
+   "path": "cheat/PCSB00557.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00560.psv": [
+  {
+   "path": "PCSB00560.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00563.psv": [
+  {
+   "path": "db/PCSB00563.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00563.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00564.psv": [
+  {
+   "path": "cheat/PCSB00564.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00566.psv": [
+  {
+   "path": "db/PCSB00566.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00568.psv": [
+  {
+   "path": "db/PCSB00568.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00569.psv": [
+  {
+   "path": "db/PCSB00569.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00573.psv": [
+  {
+   "path": "cheat/PCSB00573.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00574.psv": [
+  {
+   "path": "cheat/PCSB00574.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00575.psv": [
+  {
+   "path": "db/PCSB00575.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00575.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00579.psv": [
+  {
+   "path": "db/PCSB00579.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00579.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00580.psv": [
+  {
+   "path": "db/PCSB00580.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00581.psv": [
+  {
+   "path": "cheat/PCSB00581.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00582.psv": [
+  {
+   "path": "db/PCSB00582.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00582.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00583.psv": [
+  {
+   "path": "db/PCSB00583.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00590.psv": [
+  {
+   "path": "db/PCSB00590.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00592.psv": [
+  {
+   "path": "db/PCSB00592.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00592.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00594.psv": [
+  {
+   "path": "db/PCSB00594.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00594.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00596.psv": [
+  {
+   "path": "cheat/PCSB00596.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00598.psv": [
+  {
+   "path": "db/PCSB00598.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00598.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSB00598.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00601.psv": [
+  {
+   "path": "db/PCSB00601.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00602.psv": [
+  {
+   "path": "db/PCSB00602.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00602.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00618.psv": [
+  {
+   "path": "db/PCSB00618.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00618.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00619.psv": [
+  {
+   "path": "cheat/PCSB00619.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00621.psv": [
+  {
+   "path": "cheat/PCSB00621.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00626.psv": [
+  {
+   "path": "db/PCSB00626.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00626.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00638.psv": [
+  {
+   "path": "cheat/PCSB00638.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00640.psv": [
+  {
+   "path": "db/PCSB00640.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00640.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00643.psv": [
+  {
+   "path": "cheat/PCSB00643.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00648.psv": [
+  {
+   "path": "db/PCSB00648.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00650.psv": [
+  {
+   "path": "db/PCSB00650.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00652.psv": [
+  {
+   "path": "cheat/PCSB00652.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00660.psv": [
+  {
+   "path": "cheat/PCSB00660.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00661.psv": [
+  {
+   "path": "db/PCSB00661.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00661.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00662.psv": [
+  {
+   "path": "db/PCSB00662.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00664.psv": [
+  {
+   "path": "cheat/PCSB00664.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00669.psv": [
+  {
+   "path": "cheat/PCSB00669.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00676.psv": [
+  {
+   "path": "db/PCSB00676.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00676.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00682.psv": [
+  {
+   "path": "db/PCSB00682.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00684.psv": [
+  {
+   "path": "db/PCSB00684.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00694.psv": [
+  {
+   "path": "db/PCSB00694.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00694.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00697.psv": [
+  {
+   "path": "db/PCSB00697.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00700.psv": [
+  {
+   "path": "db/PCSB00700.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00701.psv": [
+  {
+   "path": "db/PCSB00701.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00702.psv": [
+  {
+   "path": "db/PCSB00702.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00703.psv": [
+  {
+   "path": "cheat/PCSB00703.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00704.psv": [
+  {
+   "path": "db/PCSB00704.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00704.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00705.psv": [
+  {
+   "path": "db/PCSB00705.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00706.psv": [
+  {
+   "path": "db/PCSB00706.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00710.psv": [
+  {
+   "path": "db/PCSB00710.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00710.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00713.psv": [
+  {
+   "path": "db/PCSB00713.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00713.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00716.psv": [
+  {
+   "path": "db/PCSB00716.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00717.psv": [
+  {
+   "path": "db/PCSB00717.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00717.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00720.psv": [
+  {
+   "path": "db/PCSB00720.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00741.psv": [
+  {
+   "path": "db/PCSB00741.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00742.psv": [
+  {
+   "path": "db/PCSB00742.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00743.psv": [
+  {
+   "path": "db/PCSB00743.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00743.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00744.psv": [
+  {
+   "path": "db/PCSB00744.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00751.psv": [
+  {
+   "path": "db/PCSB00751.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00751.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00763.psv": [
+  {
+   "path": "db/PCSB00763.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00764.psv": [
+  {
+   "path": "db/PCSB00764.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSB00764.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00767.psv": [
+  {
+   "path": "db/PCSB00767.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00769.psv": [
+  {
+   "path": "db/PCSB00769.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00772.psv": [
+  {
+   "path": "db/PCSB00772.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00772.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00774.psv": [
+  {
+   "path": "db/PCSB00774.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00776.psv": [
+  {
+   "path": "db/PCSB00776.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00776.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00779.psv": [
+  {
+   "path": "db/PCSB00779.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00782.psv": [
+  {
+   "path": "db/PCSB00782.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00782.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00783.psv": [
+  {
+   "path": "db/PCSB00783.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00786.psv": [
+  {
+   "path": "cheat/PCSB00786.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00788.psv": [
+  {
+   "path": "db/PCSB00788.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00792.psv": [
+  {
+   "path": "cheat/PCSB00792.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00797.psv": [
+  {
+   "path": "db/PCSB00797.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00797.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00798.psv": [
+  {
+   "path": "db/PCSB00798.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00798.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00803.psv": [
+  {
+   "path": "db/PCSB00803.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00806.psv": [
+  {
+   "path": "db/PCSB00806.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00806.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00810.psv": [
+  {
+   "path": "cheat/PCSB00810.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00811.psv": [
+  {
+   "path": "cheat/PCSB00811.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00813.psv": [
+  {
+   "path": "db/PCSB00813.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00823.psv": [
+  {
+   "path": "db/PCSB00823.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00826.psv": [
+  {
+   "path": "db/PCSB00826.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00827.psv": [
+  {
+   "path": "cheat/PCSB00827.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00828.psv": [
+  {
+   "path": "db/PCSB00828.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00828.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00830.psv": [
+  {
+   "path": "db/PCSB00830.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00840.psv": [
+  {
+   "path": "db/PCSB00840.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00842.psv": [
+  {
+   "path": "db/PCSB00842.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00853.psv": [
+  {
+   "path": "db/PCSB00853.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00859.psv": [
+  {
+   "path": "db/PCSB00859.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00861.psv": [
+  {
+   "path": "cheat/PCSB00861.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00866.psv": [
+  {
+   "path": "db/PCSB00866.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00866.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00867.psv": [
+  {
+   "path": "db/PCSB00867.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00869.psv": [
+  {
+   "path": "db/PCSB00869.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00871.psv": [
+  {
+   "path": "db/PCSB00871.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00871.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00875.psv": [
+  {
+   "path": "cheat/PCSB00875.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00876.psv": [
+  {
+   "path": "db/PCSB00876.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00877.psv": [
+  {
+   "path": "cheat/PCSB00877.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00881.psv": [
+  {
+   "path": "db/PCSB00881.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00881.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSB00881.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00882.psv": [
+  {
+   "path": "db/PCSB00882.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00882.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00884.psv": [
+  {
+   "path": "db/PCSB00884.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00884.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00892.psv": [
+  {
+   "path": "db/PCSB00892.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00893.psv": [
+  {
+   "path": "db/PCSB00893.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00898.psv": [
+  {
+   "path": "db/PCSB00898.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00898.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00899.psv": [
+  {
+   "path": "db/PCSB00899.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00903.psv": [
+  {
+   "path": "db/PCSB00903.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00906.psv": [
+  {
+   "path": "db/PCSB00906.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00907.psv": [
+  {
+   "path": "db/PCSB00907.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00907.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00908.psv": [
+  {
+   "path": "db/PCSB00908.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00921.psv": [
+  {
+   "path": "db/PCSB00921.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00923.psv": [
+  {
+   "path": "db/PCSB00923.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00924.psv": [
+  {
+   "path": "db/PCSB00924.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB00927.psv": [
+  {
+   "path": "db/PCSB00927.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00927.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00931.psv": [
+  {
+   "path": "cheat/PCSB00931.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00935.psv": [
+  {
+   "path": "cheat/PCSB00935.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00939.psv": [
+  {
+   "path": "db/PCSB00939.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00940.psv": [
+  {
+   "path": "cheat/PCSB00940.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00951.psv": [
+  {
+   "path": "db/PCSB00951.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00951.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00953.psv": [
+  {
+   "path": "db/PCSB00953.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00959.psv": [
+  {
+   "path": "cheat/PCSB00959.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00960.psv": [
+  {
+   "path": "cheat/PCSB00960.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00963.psv": [
+  {
+   "path": "db/PCSB00963.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00972.psv": [
+  {
+   "path": "cheat/PCSB00972.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00973.psv": [
+  {
+   "path": "db/PCSB00973.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00975.psv": [
+  {
+   "path": "db/PCSB00975.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSB00975.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB00977.psv": [
+  {
+   "path": "db/PCSB00977.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00979.psv": [
+  {
+   "path": "cheat/PCSB00979.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00981.psv": [
+  {
+   "path": "db/PCSB00981.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00981.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00983.psv": [
+  {
+   "path": "db/PCSB00983.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00984.psv": [
+  {
+   "path": "db/PCSB00984.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00986.psv": [
+  {
+   "path": "db/PCSB00986.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB00986.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00987.psv": [
+  {
+   "path": "db/PCSB00987.psv",
+   "source": "psfiles-vitacheat"
+  },
+  {
+   "path": "cheat/PCSB00987.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00989.psv": [
+  {
+   "path": "db/PCSB00989.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00990.psv": [
+  {
+   "path": "db/PCSB00990.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00995.psv": [
+  {
+   "path": "cheat/PCSB00995.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00997.psv": [
+  {
+   "path": "db/PCSB00997.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01007.psv": [
+  {
+   "path": "cheat/PCSB01007.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01011.psv": [
+  {
+   "path": "db/PCSB01011.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01011.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01013.psv": [
+  {
+   "path": "cheat/PCSB01013.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01016.psv": [
+  {
+   "path": "db/PCSB01016.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01016.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01017-other.psv": [
+  {
+   "path": "cheat/PCSB01017.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01017.psv": [
+  {
+   "path": "db/PCSB01017.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB01020.psv": [
+  {
+   "path": "db/PCSB01020.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01020.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01021.psv": [
+  {
+   "path": "db/PCSB01021.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01023.psv": [
+  {
+   "path": "db/PCSB01023.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01028.psv": [
+  {
+   "path": "db/PCSB01028.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01028.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01030.psv": [
+  {
+   "path": "db/PCSB01030.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01030.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01037.psv": [
+  {
+   "path": "db/PCSB01037.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01038.psv": [
+  {
+   "path": "cheat/PCSB01038.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01041.psv": [
+  {
+   "path": "db/PCSB01041.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01043.psv": [
+  {
+   "path": "db/PCSB01043.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01044.psv": [
+  {
+   "path": "db/PCSB01044.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01044.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01052.psv": [
+  {
+   "path": "db/PCSB01052.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01052.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01055.psv": [
+  {
+   "path": "cheat/PCSB01055.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01059.psv": [
+  {
+   "path": "db/PCSB01059.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01059.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01062.psv": [
+  {
+   "path": "db/PCSB01062.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01064.psv": [
+  {
+   "path": "db/PCSB01064.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01064.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01068.psv": [
+  {
+   "path": "db/PCSB01068.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01068.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01072.psv": [
+  {
+   "path": "db/PCSB01072.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01073.psv": [
+  {
+   "path": "db/PCSB01073.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01081.psv": [
+  {
+   "path": "db/PCSB01081.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01081.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01082.psv": [
+  {
+   "path": "db/PCSB01082.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01085.psv": [
+  {
+   "path": "db/PCSB01085.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01085.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01087.psv": [
+  {
+   "path": "db/PCSB01087.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01087.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01090.psv": [
+  {
+   "path": "db/PCSB01090.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01090.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01093.psv": [
+  {
+   "path": "db/PCSB01093.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01095.psv": [
+  {
+   "path": "db/PCSB01095.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01097.psv": [
+  {
+   "path": "db/PCSB01097.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01101.psv": [
+  {
+   "path": "db/PCSB01101.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01101.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01103.psv": [
+  {
+   "path": "db/PCSB01103.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01108.psv": [
+  {
+   "path": "db/PCSB01108.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01108.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01110.psv": [
+  {
+   "path": "db/PCSB01110.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01113.psv": [
+  {
+   "path": "db/PCSB01113.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01113.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01114.psv": [
+  {
+   "path": "db/PCSB01114.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01114.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01117.psv": [
+  {
+   "path": "db/PCSB01117.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01118.psv": [
+  {
+   "path": "db/PCSB01118.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01118.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01119.psv": [
+  {
+   "path": "db/PCSB01119.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01120.psv": [
+  {
+   "path": "db/PCSB01120.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01120.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01122.psv": [
+  {
+   "path": "db/PCSB01122.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01128.psv": [
+  {
+   "path": "db/PCSB01128.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01128.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01131.psv": [
+  {
+   "path": "db/PCSB01131.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01133.psv": [
+  {
+   "path": "db/PCSB01133.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB01140.psv": [
+  {
+   "path": "cheat/PCSB01140.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01144.psv": [
+  {
+   "path": "cheat/PCSB01144.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01145.psv": [
+  {
+   "path": "db/PCSB01145.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01150.psv": [
+  {
+   "path": "db/PCSB01150.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01153.psv": [
+  {
+   "path": "db/PCSB01153.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01158.psv": [
+  {
+   "path": "cheat/PCSB01158.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01160.psv": [
+  {
+   "path": "db/PCSB01160.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01160.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01163.psv": [
+  {
+   "path": "db/PCSB01163.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01163.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSB01163.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSB01173.psv": [
+  {
+   "path": "db/PCSB01173.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01179.psv": [
+  {
+   "path": "db/PCSB01179.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01183.psv": [
+  {
+   "path": "db/PCSB01183.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01183.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01190.psv": [
+  {
+   "path": "db/PCSB01190.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01190.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01192.psv": [
+  {
+   "path": "db/PCSB01192.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01192.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01193.psv": [
+  {
+   "path": "cheat/PCSB01193.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01202.psv": [
+  {
+   "path": "db/PCSB01202.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01207.psv": [
+  {
+   "path": "cheat/PCSB01207.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01208.psv": [
+  {
+   "path": "db/PCSB01208.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01208.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01218.psv": [
+  {
+   "path": "db/PCSB01218.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01223.psv": [
+  {
+   "path": "db/PCSB01223.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01224.psv": [
+  {
+   "path": "db/PCSB01224.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSB01225.psv": [
+  {
+   "path": "db/PCSB01225.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01225.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01226.psv": [
+  {
+   "path": "db/PCSB01226.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01226.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01247.psv": [
+  {
+   "path": "db/PCSB01247.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01249.psv": [
+  {
+   "path": "db/PCSB01249.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01250.psv": [
+  {
+   "path": "db/PCSB01250.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01250.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01256.psv": [
+  {
+   "path": "db/PCSB01256.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01257.psv": [
+  {
+   "path": "db/PCSB01257.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01266.psv": [
+  {
+   "path": "db/PCSB01266.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01266.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01268.psv": [
+  {
+   "path": "db/PCSB01268.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01268.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01288.psv": [
+  {
+   "path": "db/PCSB01288.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01317.psv": [
+  {
+   "path": "db/PCSB01317.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01321.psv": [
+  {
+   "path": "db/PCSB01321.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01321.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01324.psv": [
+  {
+   "path": "db/PCSB01324.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01349.psv": [
+  {
+   "path": "db/PCSB01349.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01354.psv": [
+  {
+   "path": "db/PCSB01354.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01361.psv": [
+  {
+   "path": "db/PCSB01361.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01375.psv": [
+  {
+   "path": "db/PCSB01375.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01375.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01392.psv": [
+  {
+   "path": "cheat/PCSB01392.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01406.psv": [
+  {
+   "path": "db/PCSB01406.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSB01406.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01422.psv": [
+  {
+   "path": "db/PCSB01422.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01435.psv": [
+  {
+   "path": "db/PCSB01435.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01437.psv": [
+  {
+   "path": "db/PCSB01437.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01439.psv": [
+  {
+   "path": "db/PCSB01439.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01441.psv": [
+  {
+   "path": "db/PCSB01441.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01460.psv": [
+  {
+   "path": "cheat/PCSB01460.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSB01476.psv": [
+  {
+   "path": "db/PCSB01476.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01479.psv": [
+  {
+   "path": "db/PCSB01479.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSB01480.psv": [
+  {
+   "path": "cheat/PCSB01480.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSC00001.psv": [
+  {
+   "path": "cheat/PCSC00001.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSC00039.psv": [
+  {
+   "path": "db/PCSC00039.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSC00054.psv": [
+  {
+   "path": "cheat/PCSC00054.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSD00001.psv": [
+  {
+   "path": "db/PCSD00001.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSD00003.psv": [
+  {
+   "path": "db/PCSD00003.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSD00008.psv": [
+  {
+   "path": "db/PCSD00008.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSD00033.psv": [
+  {
+   "path": "db/PCSD00033.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSD00033.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSD00035.psv": [
+  {
+   "path": "db/PCSD00035.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSD00040.psv": [
+  {
+   "path": "db/PCSD00040.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSD00065.psv": [
+  {
+   "path": "db/PCSD00065.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSD00065.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSD00071.psv": [
+  {
+   "path": "db/PCSD00071.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSD00079.psv": [
+  {
+   "path": "db/PCSD00079.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSD00082.psv": [
+  {
+   "path": "db/PCSD00082.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSD00084.psv": [
+  {
+   "path": "db/PCSD00084.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSD00087.psv": [
+  {
+   "path": "db/PCSD00087.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00001.psv": [
+  {
+   "path": "db/PCSE00001.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00001.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00003.psv": [
+  {
+   "path": "db/PCSE00003.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00003.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00004.psv": [
+  {
+   "path": "db/PCSE00004.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00006.psv": [
+  {
+   "path": "db/PCSE00006.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00007.psv": [
+  {
+   "path": "db/PCSE00007.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00007.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSE00007.psv",
+   "source": "vitacheat-database-shumnot"
+  }
+ ],
+ "PCSE00008.psv": [
+  {
+   "path": "db/PCSE00008.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSE00008.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE00012.psv": [
+  {
+   "path": "db/PCSE00012.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00014.psv": [
+  {
+   "path": "db/PCSE00014.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00015.psv": [
+  {
+   "path": "cheat/PCSE00015.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00016.psv": [
+  {
+   "path": "db/PCSE00016.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00019.psv": [
+  {
+   "path": "db/PCSE00019.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00019.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSE00019.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00020.psv": [
+  {
+   "path": "db/PCSE00020.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00020.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSE00020.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE00021.psv": [
+  {
+   "path": "db/PCSE00021.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00022-v100.psv": [
+  {
+   "path": "PCSE00022.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE00022.psv": [
+  {
+   "path": "db/PCSE00022.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00022.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00023.psv": [
+  {
+   "path": "db/PCSE00023.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00033.psv": [
+  {
+   "path": "db/PCSE00033.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00033.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSE00033.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00036.psv": [
+  {
+   "path": "db/PCSE00036.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00043.psv": [
+  {
+   "path": "db/PCSE00043.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00051-other.psv": [
+  {
+   "path": "PCSE00051.psv",
+   "source": "psvita-cheat-files"
+  },
+  {
+   "path": "PCSE00051.psv",
+   "source": "vitacheat-database-shumnot"
+  }
+ ],
+ "PCSE00051.psv": [
+  {
+   "path": "db/PCSE00051.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00052.psv": [
+  {
+   "path": "db/PCSE00052.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00057.psv": [
+  {
+   "path": "db/PCSE00057.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00061.psv": [
+  {
+   "path": "db/PCSE00061.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00061.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSE00061.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE00064.psv": [
+  {
+   "path": "db/PCSE00064.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00065.psv": [
+  {
+   "path": "db/PCSE00065.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00068.psv": [
+  {
+   "path": "db/PCSE00068.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00078.psv": [
+  {
+   "path": "db/PCSE00078.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00078.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSE00078.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00088.psv": [
+  {
+   "path": "cheat/PCSE00088.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00089.psv": [
+  {
+   "path": "db/PCSE00089.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSE00089.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE00090.psv": [
+  {
+   "path": "db/PCSE00090.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00119.psv": [
+  {
+   "path": "db/PCSE00119.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00120.psv": [
+  {
+   "path": "db/PCSE00120.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00137.psv": [
+  {
+   "path": "db/PCSE00137.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00137.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00208.psv": [
+  {
+   "path": "db/PCSE00208.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00209.psv": [
+  {
+   "path": "db/PCSE00209.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00220.psv": [
+  {
+   "path": "db/PCSE00220.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00224.psv": [
+  {
+   "path": "db/PCSE00224.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00224.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00229.psv": [
+  {
+   "path": "db/PCSE00229.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00229.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00231.psv": [
+  {
+   "path": "db/PCSE00231.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00233.psv": [
+  {
+   "path": "db/PCSE00233.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSE00233.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE00235.psv": [
+  {
+   "path": "db/PCSE00235.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00240.psv": [
+  {
+   "path": "db/PCSE00240.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00240.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00244.psv": [
+  {
+   "path": "db/PCSE00244.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00244.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00245.psv": [
+  {
+   "path": "db/PCSE00245.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00250.psv": [
+  {
+   "path": "db/PCSE00250.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00250.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00261.psv": [
+  {
+   "path": "db/PCSE00261.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00266.psv": [
+  {
+   "path": "db/PCSE00266.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00271.psv": [
+  {
+   "path": "db/PCSE00271.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00273.psv": [
+  {
+   "path": "db/PCSE00273.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00283.psv": [
+  {
+   "path": "db/PCSE00283.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00283.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00284.psv": [
+  {
+   "path": "db/PCSE00284.psv",
+   "source": "psfiles-vitacheat"
+  },
+  {
+   "path": "cheat/PCSE00284.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00288.psv": [
+  {
+   "path": "cheat/PCSE00288.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00293.psv": [
+  {
+   "path": "db/PCSE00293.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSE00293.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE00295.psv": [
+  {
+   "path": "cheat/PCSE00295.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00296.psv": [
+  {
+   "path": "db/PCSE00296.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00296.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00299.psv": [
+  {
+   "path": "db/PCSE00299.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00300.psv": [
+  {
+   "path": "db/PCSE00300.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00300.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00314.psv": [
+  {
+   "path": "db/PCSE00314.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00317.psv": [
+  {
+   "path": "db/PCSE00317.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSE00317.psv",
+   "source": "terraria-gabbott507"
+  }
+ ],
+ "PCSE00318.psv": [
+  {
+   "path": "cheat/PCSE00318.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00325.psv": [
+  {
+   "path": "db/PCSE00325.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00326.psv": [
+  {
+   "path": "cheat/PCSE00326.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00328.psv": [
+  {
+   "path": "db/PCSE00328.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00328.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00333.psv": [
+  {
+   "path": "db/PCSE00333.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00340.psv": [
+  {
+   "path": "cheat/PCSE00340.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00349.psv": [
+  {
+   "path": "db/PCSE00349.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00358.psv": [
+  {
+   "path": "db/PCSE00358.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSE00358.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE00360.psv": [
+  {
+   "path": "cheat/PCSE00360.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00362.psv": [
+  {
+   "path": "db/PCSE00362.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00373-other.psv": [
+  {
+   "path": "PCSE00373.psv",
+   "source": "vitacheat-database-shumnot"
+  }
+ ],
+ "PCSE00373.psv": [
+  {
+   "path": "db/PCSE00373.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00373.psv",
+   "source": "vitacheat-nolberto82"
+  }
+ ],
+ "PCSE00376.psv": [
+  {
+   "path": "db/PCSE00376.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00380.psv": [
+  {
+   "path": "db/PCSE00380.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00381.psv": [
+  {
+   "path": "cheat/PCSE00381.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00383.psv": [
+  {
+   "path": "db/PCSE00383.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00383.psv",
+   "source": "vitacheat-nolberto82"
+  }
+ ],
+ "PCSE00384.psv": [
+  {
+   "path": "cheat/PCSE00384.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00398.psv": [
+  {
+   "path": "db/PCSE00398.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00398.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00401.psv": [
+  {
+   "path": "db/PCSE00401.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSE00401.psv",
+   "source": "psvita-cheat-files"
+  },
+  {
+   "path": "db/PCSE00401.psv",
+   "source": "vitacheat-nolberto82"
+  }
+ ],
+ "PCSE00405.psv": [
+  {
+   "path": "db/PCSE00405.psv",
+   "source": "psfiles-vitacheat"
+  },
+  {
+   "path": "cheat/PCSE00405.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00409.psv": [
+  {
+   "path": "db/PCSE00409.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00423.psv": [
+  {
+   "path": "db/PCSE00423.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00423.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00428.psv": [
+  {
+   "path": "db/PCSE00428.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00429.psv": [
+  {
+   "path": "db/PCSE00429.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00442.psv": [
+  {
+   "path": "db/PCSE00442.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00442.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSE00442.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE00443.psv": [
+  {
+   "path": "db/PCSE00443.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00449.psv": [
+  {
+   "path": "db/PCSE00449.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00450.psv": [
+  {
+   "path": "db/PCSE00450.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00458.psv": [
+  {
+   "path": "db/PCSE00458.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00458.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00463.psv": [
+  {
+   "path": "db/PCSE00463.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00463.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00465-mp.psv": [
+  {
+   "path": "db/PCSE00465-mp.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00465.psv": [
+  {
+   "path": "db/PCSE00465.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00465.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00466.psv": [
+  {
+   "path": "db/PCSE00466.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00466.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSE00466.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE00467.psv": [
+  {
+   "path": "db/PCSE00467.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00473.psv": [
+  {
+   "path": "db/PCSE00473.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00478-other.psv": [
+  {
+   "path": "PCSE00478.psv",
+   "source": "vitacheat-database-shumnot"
+  }
+ ],
+ "PCSE00478.psv": [
+  {
+   "path": "db/PCSE00478.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00480.psv": [
+  {
+   "path": "db/PCSE00480.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00486.psv": [
+  {
+   "path": "db/PCSE00486.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00486.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00491.psv": [
+  {
+   "path": "PCSE00491.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE00492.psv": [
+  {
+   "path": "db/PCSE00492.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00503.psv": [
+  {
+   "path": "db/PCSE00503.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00507.psv": [
+  {
+   "path": "db/PCSE00507.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00507.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00508.psv": [
+  {
+   "path": "db/PCSE00508.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00513.psv": [
+  {
+   "path": "db/PCSE00513.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00516.psv": [
+  {
+   "path": "db/PCSE00516.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00516.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00518.psv": [
+  {
+   "path": "db/PCSE00518.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00526.psv": [
+  {
+   "path": "db/PCSE00526.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00534.psv": [
+  {
+   "path": "cheat/PCSE00534.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00536.psv": [
+  {
+   "path": "db/PCSE00536.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00537.psv": [
+  {
+   "path": "db/PCSE00537.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00537.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00546.psv": [
+  {
+   "path": "db/PCSE00546.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00551.psv": [
+  {
+   "path": "db/PCSE00551.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00551.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSE00551.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE00561.psv": [
+  {
+   "path": "db/PCSE00561.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00567.psv": [
+  {
+   "path": "db/PCSE00567.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00568.psv": [
+  {
+   "path": "db/PCSE00568.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00573.psv": [
+  {
+   "path": "db/PCSE00573.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00577.psv": [
+  {
+   "path": "db/PCSE00577.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00582.psv": [
+  {
+   "path": "db/PCSE00582.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00582.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00584.psv": [
+  {
+   "path": "cheat/PCSE00584.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00587.psv": [
+  {
+   "path": "db/PCSE00587.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00587.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00589.psv": [
+  {
+   "path": "db/PCSE00589.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00589.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00595.psv": [
+  {
+   "path": "db/PCSE00595.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSE00595.psv",
+   "source": "vitacheat-database-shumnot"
+  }
+ ],
+ "PCSE00597.psv": [
+  {
+   "path": "db/PCSE00597.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSE00597.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE00604.psv": [
+  {
+   "path": "db/PCSE00604.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00604.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00606.psv": [
+  {
+   "path": "db/PCSE00606.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00608.psv": [
+  {
+   "path": "db/PCSE00608.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00608.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00638.psv": [
+  {
+   "path": "db/PCSE00638.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00640-v108.psv": [
+  {
+   "path": "cheat/PCSE00640.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00640.psv": [
+  {
+   "path": "db/PCSE00640.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00641.psv": [
+  {
+   "path": "db/PCSE00641.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00661.psv": [
+  {
+   "path": "db/PCSE00661.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00665.psv": [
+  {
+   "path": "db/PCSE00665.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00665.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00670.psv": [
+  {
+   "path": "cheat/PCSE00670.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00672.psv": [
+  {
+   "path": "cheat/PCSE00672.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00673.psv": [
+  {
+   "path": "cheat/PCSE00673.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00681.psv": [
+  {
+   "path": "db/PCSE00681.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00683.psv": [
+  {
+   "path": "db/PCSE00683.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00689.psv": [
+  {
+   "path": "cheat/PCSE00689.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00692.psv": [
+  {
+   "path": "cheat/PCSE00692.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00693.psv": [
+  {
+   "path": "cheat/PCSE00693.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00694.psv": [
+  {
+   "path": "db/PCSE00694.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00694.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00707.psv": [
+  {
+   "path": "db/PCSE00707.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00707.psv",
+   "source": "psfiles-vitacheat"
+  },
+  {
+   "path": "db/PCSE00707.psv",
+   "source": "vitacheat-nolberto82"
+  }
+ ],
+ "PCSE00710.psv": [
+  {
+   "path": "cheat/PCSE00710.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00714.psv": [
+  {
+   "path": "db/PCSE00714.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00716.psv": [
+  {
+   "path": "cheat/PCSE00716.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00726.psv": [
+  {
+   "path": "db/PCSE00726.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00734.psv": [
+  {
+   "path": "db/PCSE00734.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00737.psv": [
+  {
+   "path": "cheat/PCSE00737.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00738-other.psv": [
+  {
+   "path": "PCSE00738.psv",
+   "source": "vitacheat-database-shumnot"
+  }
+ ],
+ "PCSE00738.psv": [
+  {
+   "path": "db/PCSE00738.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00738.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00740.psv": [
+  {
+   "path": "db/PCSE00740.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00743.psv": [
+  {
+   "path": "db/PCSE00743.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00755.psv": [
+  {
+   "path": "db/PCSE00755.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00755.psv",
+   "source": "vitacheat-nolberto82"
+  }
+ ],
+ "PCSE00769.psv": [
+  {
+   "path": "db/PCSE00769.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00769.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00771.psv": [
+  {
+   "path": "db/PCSE00771.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00786.psv": [
+  {
+   "path": "db/PCSE00786.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00789-other.psv": [
+  {
+   "path": "PCSE00789.psv",
+   "source": "vitacheat-database-shumnot"
+  }
+ ],
+ "PCSE00789.psv": [
+  {
+   "path": "db/PCSE00789.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00790.psv": [
+  {
+   "path": "cheat/PCSE00790.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00791.psv": [
+  {
+   "path": "db/PCSE00791.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00791.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00792.psv": [
+  {
+   "path": "db/PCSE00792.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00792.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00797.psv": [
+  {
+   "path": "cheat/PCSE00797.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00800.psv": [
+  {
+   "path": "db/PCSE00800.psv",
+   "source": "psfiles-vitacheat"
+  },
+  {
+   "path": "cheat/PCSE00800.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00801-other.psv": [
+  {
+   "path": "PCSE00801.psv",
+   "source": "vitacheat-database-shumnot"
+  }
+ ],
+ "PCSE00801.psv": [
+  {
+   "path": "db/PCSE00801.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00806.psv": [
+  {
+   "path": "cheat/PCSE00806.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00808.psv": [
+  {
+   "path": "db/PCSE00808.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00812.psv": [
+  {
+   "path": "cheat/PCSE00812.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00813.psv": [
+  {
+   "path": "db/PCSE00813.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00827.psv": [
+  {
+   "path": "db/PCSE00827.psv",
+   "source": "psfiles-vitacheat"
+  },
+  {
+   "path": "cheat/PCSE00827.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00845.psv": [
+  {
+   "path": "cheat/PCSE00845.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00850.psv": [
+  {
+   "path": "db/PCSE00850.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00850.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00865.psv": [
+  {
+   "path": "db/PCSE00865.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00873.psv": [
+  {
+   "path": "cheat/PCSE00873.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00879.psv": [
+  {
+   "path": "cheat/PCSE00879.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSE00879.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00880.psv": [
+  {
+   "path": "db/PCSE00880.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00881.psv": [
+  {
+   "path": "db/PCSE00881.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00883.psv": [
+  {
+   "path": "db/PCSE00883.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00893.psv": [
+  {
+   "path": "db/PCSE00893.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00893.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSE00893.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE00896.psv": [
+  {
+   "path": "db/PCSE00896.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00899.psv": [
+  {
+   "path": "PCSE00899.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE00903.psv": [
+  {
+   "path": "db/PCSE00903.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00903.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSE00903.psv",
+   "source": "psvita-cheat-files"
+  },
+  {
+   "path": "db/PCSE00903.psv",
+   "source": "vitacheat-vaass95"
+  }
+ ],
+ "PCSE00904.psv": [
+  {
+   "path": "db/PCSE00904.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00905.psv": [
+  {
+   "path": "db/PCSE00905.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00906.psv": [
+  {
+   "path": "db/PCSE00906.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00909.psv": [
+  {
+   "path": "db/PCSE00909.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00912.psv": [
+  {
+   "path": "db/PCSE00912.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00915.psv": [
+  {
+   "path": "db/PCSE00915.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00916.psv": [
+  {
+   "path": "db/PCSE00916.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00930.psv": [
+  {
+   "path": "db/PCSE00930.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00940.psv": [
+  {
+   "path": "db/PCSE00940.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00950-v100.psv": [
+  {
+   "path": "PCSE00950.psv",
+   "source": "vitacheat-database-shumnot"
+  }
+ ],
+ "PCSE00950.psv": [
+  {
+   "path": "db/PCSE00950.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00950.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00951.psv": [
+  {
+   "path": "db/PCSE00951.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00958.psv": [
+  {
+   "path": "db/PCSE00958.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE00958.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00964.psv": [
+  {
+   "path": "db/PCSE00964.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE00964.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE00981.psv": [
+  {
+   "path": "db/PCSE00981.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00993.psv": [
+  {
+   "path": "db/PCSE00993.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE00995.psv": [
+  {
+   "path": "db/PCSE00995.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE01003.psv": [
+  {
+   "path": "db/PCSE01003.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01013.psv": [
+  {
+   "path": "db/PCSE01013.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE01023.psv": [
+  {
+   "path": "db/PCSE01023.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01026.psv": [
+  {
+   "path": "db/PCSE01026.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE01026.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01031.psv": [
+  {
+   "path": "db/PCSE01031.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01033.psv": [
+  {
+   "path": "db/PCSE01033.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01034.psv": [
+  {
+   "path": "db/PCSE01034.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE01034.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSE01034.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE01037.psv": [
+  {
+   "path": "db/PCSE01037.psv",
+   "source": "psfiles-vitacheat"
+  },
+  {
+   "path": "cheat/PCSE01037.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01044.psv": [
+  {
+   "path": "db/PCSE01044.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01046.psv": [
+  {
+   "path": "db/PCSE01046.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01048.psv": [
+  {
+   "path": "db/PCSE01048.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01049.psv": [
+  {
+   "path": "db/PCSE01049.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE01049.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01052.psv": [
+  {
+   "path": "db/PCSE01052.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE01052.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01068.psv": [
+  {
+   "path": "db/PCSE01068.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01086.psv": [
+  {
+   "path": "cheat/PCSE01086.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01097.psv": [
+  {
+   "path": "db/PCSE01097.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE01097.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01103.psv": [
+  {
+   "path": "db/PCSE01103.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE01103.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01111.psv": [
+  {
+   "path": "db/PCSE01111.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01113.psv": [
+  {
+   "path": "db/PCSE01113.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01125.psv": [
+  {
+   "path": "cheat/PCSE01125.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01128.psv": [
+  {
+   "path": "db/PCSE01128.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE01136.psv": [
+  {
+   "path": "db/PCSE01136.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01139.psv": [
+  {
+   "path": "db/PCSE01139.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE01143.psv": [
+  {
+   "path": "db/PCSE01143.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01144.psv": [
+  {
+   "path": "db/PCSE01144.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01146.psv": [
+  {
+   "path": "cheat/PCSE01146.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01147.psv": [
+  {
+   "path": "db/PCSE01147.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01149.psv": [
+  {
+   "path": "db/PCSE01149.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01153.psv": [
+  {
+   "path": "db/PCSE01153.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE01153.psv",
+   "source": "psfiles-vitacheat"
+  },
+  {
+   "path": "PCSE01153.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSE01171.psv": [
+  {
+   "path": "db/PCSE01171.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE01171.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01180.psv": [
+  {
+   "path": "cheat/PCSE01180.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01191.psv": [
+  {
+   "path": "db/PCSE01191.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01193.psv": [
+  {
+   "path": "cheat/PCSE01193.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01224.psv": [
+  {
+   "path": "db/PCSE01224.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01226.psv": [
+  {
+   "path": "cheat/PCSE01226.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01232.psv": [
+  {
+   "path": "cheat/PCSE01232.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSE01232.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE01235.psv": [
+  {
+   "path": "db/PCSE01235.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE01235.psv",
+   "source": "psfiles-vitacheat"
+  },
+  {
+   "path": "db/PCSE01235.psv",
+   "source": "vitacheat-nolberto82"
+  }
+ ],
+ "PCSE01251.psv": [
+  {
+   "path": "db/PCSE01251.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01262.psv": [
+  {
+   "path": "db/PCSE01262.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01314.psv": [
+  {
+   "path": "cheat/PCSE01314.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01315.psv": [
+  {
+   "path": "db/PCSE01315.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE01337.psv": [
+  {
+   "path": "cheat/PCSE01337.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01361.psv": [
+  {
+   "path": "db/PCSE01361.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01385.psv": [
+  {
+   "path": "cheat/PCSE01385.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01400.psv": [
+  {
+   "path": "db/PCSE01400.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01401.psv": [
+  {
+   "path": "db/PCSE01401.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01409.psv": [
+  {
+   "path": "db/PCSE01409.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01418.psv": [
+  {
+   "path": "db/PCSE01418.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01441.psv": [
+  {
+   "path": "db/PCSE01441.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE01481.psv": [
+  {
+   "path": "db/PCSE01481.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01487.psv": [
+  {
+   "path": "db/PCSE01487.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSE01487.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSE01497.psv": [
+  {
+   "path": "db/PCSE01497.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSE01497.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE01500.psv": [
+  {
+   "path": "db/PCSE01500.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSE01513.psv": [
+  {
+   "path": "db/PCSE01513.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00002.psv": [
+  {
+   "path": "db/PCSF00002.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00007.psv": [
+  {
+   "path": "db/PCSF00007.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00012.psv": [
+  {
+   "path": "db/PCSF00012.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSF00012.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00019.psv": [
+  {
+   "path": "cheat/PCSF00019.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00021.psv": [
+  {
+   "path": "db/PCSF00021.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00024.psv": [
+  {
+   "path": "db/PCSF00024.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00068.psv": [
+  {
+   "path": "db/PCSF00068.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00076.psv": [
+  {
+   "path": "cheat/PCSF00076.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00088.psv": [
+  {
+   "path": "cheat/PCSF00088.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00139.psv": [
+  {
+   "path": "cheat/PCSF00139.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00140.psv": [
+  {
+   "path": "db/PCSF00140.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSF00140.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00153.psv": [
+  {
+   "path": "db/PCSF00153.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00164.psv": [
+  {
+   "path": "db/PCSF00164.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00167.psv": [
+  {
+   "path": "db/PCSF00167.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00178.psv": [
+  {
+   "path": "db/PCSF00178.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSF00178.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00191.psv": [
+  {
+   "path": "db/PCSF00191.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSF00191.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00209.psv": [
+  {
+   "path": "db/PCSF00209.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00214.psv": [
+  {
+   "path": "db/PCSF00214.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSF00214.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00248.psv": [
+  {
+   "path": "cheat/PCSF00248.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00249.psv": [
+  {
+   "path": "cheat/PCSF00249.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00250.psv": [
+  {
+   "path": "cheat/PCSF00250.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00262.psv": [
+  {
+   "path": "cheat/PCSF00262.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00269.psv": [
+  {
+   "path": "db/PCSF00269.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00270.psv": [
+  {
+   "path": "db/PCSF00270.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00271.psv": [
+  {
+   "path": "db/PCSF00271.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00308.psv": [
+  {
+   "path": "db/PCSF00308.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSF00308.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSF00309.psv": [
+  {
+   "path": "db/PCSF00309.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00351.psv": [
+  {
+   "path": "cheat/PCSF00351.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00354.psv": [
+  {
+   "path": "db/PCSF00354.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00427.psv": [
+  {
+   "path": "db/PCSF00427.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00438.psv": [
+  {
+   "path": "db/PCSF00438.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSF00438.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00441.psv": [
+  {
+   "path": "db/PCSF00441.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSF00441.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00446-v100.psv": [
+  {
+   "path": "PCSF00446.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSF00446.psv": [
+  {
+   "path": "db/PCSF00446.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSF00446.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00482.psv": [
+  {
+   "path": "db/PCSF00482.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00484.psv": [
+  {
+   "path": "db/PCSF00484.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSF00484.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSF00484.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSF00485.psv": [
+  {
+   "path": "db/PCSF00485.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSF00485.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSF00486.psv": [
+  {
+   "path": "db/PCSF00486.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSF00486.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSF00510.psv": [
+  {
+   "path": "db/PCSF00510.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00532.psv": [
+  {
+   "path": "db/PCSF00532.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSF00532.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00536.psv": [
+  {
+   "path": "db/PCSF00536.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSF00536.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00558.psv": [
+  {
+   "path": "db/PCSF00558.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00562.psv": [
+  {
+   "path": "db/PCSF00562.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00570.psv": [
+  {
+   "path": "db/PCSF00570.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSF00570.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00612.psv": [
+  {
+   "path": "db/PCSF00612.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSF00718.psv": [
+  {
+   "path": "cheat/PCSF00718.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSF00728.psv": [
+  {
+   "path": "db/PCSF00728.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00001.psv": [
+  {
+   "path": "db/PCSG00001.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSG00001.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00008.psv": [
+  {
+   "path": "db/PCSG00008.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00009.psv": [
+  {
+   "path": "db/PCSG00009.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSG00009.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSG00017.psv": [
+  {
+   "path": "db/PCSG00017.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00023.psv": [
+  {
+   "path": "db/PCSG00023.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00026.psv": [
+  {
+   "path": "cheat/PCSG00026.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00040.psv": [
+  {
+   "path": "db/PCSG00040.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00040.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00042.psv": [
+  {
+   "path": "db/PCSG00042.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00042.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSG00042.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00063.psv": [
+  {
+   "path": "db/PCSG00063.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00069.psv": [
+  {
+   "path": "db/PCSG00069.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00074.psv": [
+  {
+   "path": "db/PCSG00074.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00077.psv": [
+  {
+   "path": "db/PCSG00077.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00079.psv": [
+  {
+   "path": "db/PCSG00079.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00080.psv": [
+  {
+   "path": "db/PCSG00080.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00103.psv": [
+  {
+   "path": "cheat/PCSG00103.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00105.psv": [
+  {
+   "path": "cheat/PCSG00105.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00111.psv": [
+  {
+   "path": "db/PCSG00111.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00126.psv": [
+  {
+   "path": "db/PCSG00126.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00126.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00128.psv": [
+  {
+   "path": "cheat/PCSG00128.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00129.psv": [
+  {
+   "path": "cheat/PCSG00129.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00142.psv": [
+  {
+   "path": "db/PCSG00142.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00150.psv": [
+  {
+   "path": "db/PCSG00150.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00157-other.psv": [
+  {
+   "path": "PCSG00157.psv",
+   "source": "vitacheat-database-shumnot"
+  }
+ ],
+ "PCSG00157.psv": [
+  {
+   "path": "db/PCSG00157.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00163.psv": [
+  {
+   "path": "cheat/PCSG00163.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00168.psv": [
+  {
+   "path": "db/PCSG00168.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSG00168.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00171.psv": [
+  {
+   "path": "cheat/PCSG00171.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00187.psv": [
+  {
+   "path": "db/PCSG00187.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00190.psv": [
+  {
+   "path": "db/PCSG00190.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00190.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00195.psv": [
+  {
+   "path": "cheat/PCSG00195.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00196.psv": [
+  {
+   "path": "db/PCSG00196.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00196.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00198.psv": [
+  {
+   "path": "cheat/PCSG00198.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00199.psv": [
+  {
+   "path": "db/PCSG00199.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00199.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00202.psv": [
+  {
+   "path": "cheat/PCSG00202.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00205.psv": [
+  {
+   "path": "cheat/PCSG00205.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00209.psv": [
+  {
+   "path": "db/PCSG00209.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00209.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00213.psv": [
+  {
+   "path": "db/PCSG00213.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00214.psv": [
+  {
+   "path": "cheat/PCSG00214.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00219.psv": [
+  {
+   "path": "cheat/PCSG00219.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00220.psv": [
+  {
+   "path": "cheat/PCSG00220.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00224.psv": [
+  {
+   "path": "db/PCSG00224.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00225.psv": [
+  {
+   "path": "db/PCSG00225.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00225.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00246.psv": [
+  {
+   "path": "cheat/PCSG00246.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00260.psv": [
+  {
+   "path": "db/PCSG00260.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00260.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00264.psv": [
+  {
+   "path": "db/PCSG00264.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00264.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSG00264.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSG00278.psv": [
+  {
+   "path": "db/PCSG00278.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00278.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00279.psv": [
+  {
+   "path": "db/PCSG00279.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00289.psv": [
+  {
+   "path": "db/PCSG00289.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00294.psv": [
+  {
+   "path": "cheat/PCSG00294.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00302.psv": [
+  {
+   "path": "PCSG00302.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSG00329.psv": [
+  {
+   "path": "cheat/PCSG00329.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00330.psv": [
+  {
+   "path": "db/PCSG00330.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00339.psv": [
+  {
+   "path": "cheat/PCSG00339.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00350.psv": [
+  {
+   "path": "db/PCSG00350.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00351.psv": [
+  {
+   "path": "db/PCSG00351.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00351.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSG00351.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSG00354.psv": [
+  {
+   "path": "cheat/PCSG00354.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00355.psv": [
+  {
+   "path": "db/PCSG00355.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSG00355.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00358.psv": [
+  {
+   "path": "db/PCSG00358.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00361.psv": [
+  {
+   "path": "db/PCSG00361.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSG00361.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00377.psv": [
+  {
+   "path": "cheat/PCSG00377.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00388.psv": [
+  {
+   "path": "cheat/PCSG00388.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00407.psv": [
+  {
+   "path": "cheat/PCSG00407.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00408.psv": [
+  {
+   "path": "db/PCSG00408.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSG00408.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00412.psv": [
+  {
+   "path": "cheat/PCSG00412.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00418.psv": [
+  {
+   "path": "cheat/PCSG00418.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00422.psv": [
+  {
+   "path": "db/PCSG00422.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00423.psv": [
+  {
+   "path": "db/PCSG00423.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00424.psv": [
+  {
+   "path": "db/PCSG00424.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00432.psv": [
+  {
+   "path": "cheat/PCSG00432.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00444.psv": [
+  {
+   "path": "cheat/PCSG00444.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00456.psv": [
+  {
+   "path": "db/PCSG00456.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00456.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00461.psv": [
+  {
+   "path": "db/PCSG00461.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00461.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00468.psv": [
+  {
+   "path": "cheat/PCSG00468.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00474.psv": [
+  {
+   "path": "db/PCSG00474.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00479.psv": [
+  {
+   "path": "cheat/PCSG00479.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00480.psv": [
+  {
+   "path": "cheat/PCSG00480.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00488.psv": [
+  {
+   "path": "cheat/PCSG00488.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00489.psv": [
+  {
+   "path": "cheat/PCSG00489.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00490.psv": [
+  {
+   "path": "cheat/PCSG00490.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00494.psv": [
+  {
+   "path": "db/PCSG00494.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00494.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSG00494.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSG00495.psv": [
+  {
+   "path": "db/PCSG00495.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00495.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSG00495.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSG00497.psv": [
+  {
+   "path": "db/PCSG00497.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSG00497.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00498.psv": [
+  {
+   "path": "db/PCSG00498.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00499.psv": [
+  {
+   "path": "db/PCSG00499.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00500.psv": [
+  {
+   "path": "db/PCSG00500.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00503.psv": [
+  {
+   "path": "cheat/PCSG00503.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00504.psv": [
+  {
+   "path": "db/PCSG00504.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00511.psv": [
+  {
+   "path": "db/PCSG00511.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00532.psv": [
+  {
+   "path": "db/PCSG00532.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00551.psv": [
+  {
+   "path": "db/PCSG00551.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSG00551.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00554.psv": [
+  {
+   "path": "db/PCSG00554.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00557.psv": [
+  {
+   "path": "db/PCSG00557.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSG00557.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00563.psv": [
+  {
+   "path": "cheat/PCSG00563.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSG00563.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00565.psv": [
+  {
+   "path": "PSV/PCSG00565.psv",
+   "source": "vita-cheats-402144456"
+  }
+ ],
+ "PCSG00568-v100.psv": [
+  {
+   "path": "PCSG00568.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSG00568.psv": [
+  {
+   "path": "db/PCSG00568.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSG00568.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00597.psv": [
+  {
+   "path": "cheat/PCSG00597.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00600.psv": [
+  {
+   "path": "cheat/PCSG00600.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00610.psv": [
+  {
+   "path": "db/PCSG00610.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00613.psv": [
+  {
+   "path": "db/PCSG00613.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00615.psv": [
+  {
+   "path": "cheat/PCSG00615.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00622.psv": [
+  {
+   "path": "db/PCSG00622.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00632.psv": [
+  {
+   "path": "db/PCSG00632.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00633.psv": [
+  {
+   "path": "db/PCSG00633.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSG00633.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00675.psv": [
+  {
+   "path": "db/PCSG00675.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00675.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSG00675.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSG00677.psv": [
+  {
+   "path": "db/PCSG00677.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSG00677.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00678.psv": [
+  {
+   "path": "db/PCSG00678.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSG00678.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00681.psv": [
+  {
+   "path": "db/PCSG00681.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00685.psv": [
+  {
+   "path": "db/PCSG00685.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00687.psv": [
+  {
+   "path": "db/PCSG00687.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00692.psv": [
+  {
+   "path": "db/PCSG00692.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00693.psv": [
+  {
+   "path": "db/PCSG00693.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00695.psv": [
+  {
+   "path": "db/PCSG00695.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00701.psv": [
+  {
+   "path": "db/PCSG00701.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00704.psv": [
+  {
+   "path": "db/PCSG00704.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00709.psv": [
+  {
+   "path": "db/PCSG00709.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00714.psv": [
+  {
+   "path": "db/PCSG00714.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00714.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00719.psv": [
+  {
+   "path": "cheat/PCSG00719.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00728.psv": [
+  {
+   "path": "cheat/PCSG00728.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00729.psv": [
+  {
+   "path": "db/PCSG00729.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00756.psv": [
+  {
+   "path": "db/PCSG00756.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00756.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00762.psv": [
+  {
+   "path": "cheat/PCSG00762.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00771.psv": [
+  {
+   "path": "cheat/PCSG00771.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00775.psv": [
+  {
+   "path": "db/PCSG00775.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00775.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00779.psv": [
+  {
+   "path": "cheat/PCSG00779.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00783.psv": [
+  {
+   "path": "db/PCSG00783.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00792.psv": [
+  {
+   "path": "cheat/PCSG00792.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00793-v106.psv": [
+  {
+   "path": "cheat/PCSG00793.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00793.psv": [
+  {
+   "path": "db/PCSG00793.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00795.psv": [
+  {
+   "path": "db/PCSG00795.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00795.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00802.psv": [
+  {
+   "path": "db/PCSG00802.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00820.psv": [
+  {
+   "path": "db/PCSG00820.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00820.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "PCSG00820.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSG00840.psv": [
+  {
+   "path": "cheat/PCSG00840.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00841.psv": [
+  {
+   "path": "cheat/PCSG00841.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00865.psv": [
+  {
+   "path": "cheat/PCSG00865.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00868.psv": [
+  {
+   "path": "cheat/PCSG00868.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00870.psv": [
+  {
+   "path": "cheat/PCSG00870.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00878.psv": [
+  {
+   "path": "db/PCSG00878.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00881.psv": [
+  {
+   "path": "db/PCSG00881.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00882.psv": [
+  {
+   "path": "db/PCSG00882.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00920.psv": [
+  {
+   "path": "db/PCSG00920.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00920.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00929.psv": [
+  {
+   "path": "cheat/PCSG00929.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00939.psv": [
+  {
+   "path": "db/PCSG00939.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00939.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00946.psv": [
+  {
+   "path": "db/PCSG00946.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00947-v100-102.psv": [
+  {
+   "path": "PCSG00947.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSG00947.psv": [
+  {
+   "path": "db/PCSG00947.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00947.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00954.psv": [
+  {
+   "path": "db/PCSG00954.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00957.psv": [
+  {
+   "path": "db/PCSG00957.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSG00957.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG00972.psv": [
+  {
+   "path": "db/PCSG00972.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00974.psv": [
+  {
+   "path": "cheat/PCSG00974.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00979.psv": [
+  {
+   "path": "db/PCSG00979.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG00986.psv": [
+  {
+   "path": "cheat/PCSG00986.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00987.psv": [
+  {
+   "path": "db/PCSG00987.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG00987.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG00993.psv": [
+  {
+   "path": "cheat/PCSG00993.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG01002.psv": [
+  {
+   "path": "db/PCSG01002.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG01002.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG01016.psv": [
+  {
+   "path": "db/PCSG01016.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG01018.psv": [
+  {
+   "path": "db/PCSG01018.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG01018.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG01030.psv": [
+  {
+   "path": "PCSG01030.psv",
+   "source": "p5d-autoplay-kaimeng114514"
+  }
+ ],
+ "PCSG01035.psv": [
+  {
+   "path": "db/PCSG01035.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG01035.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG01073.psv": [
+  {
+   "path": "db/PCSG01073.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG01091.psv": [
+  {
+   "path": "cheat/PCSG01091.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG01093.psv": [
+  {
+   "path": "db/PCSG01093.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG01102.psv": [
+  {
+   "path": "db/PCSG01102.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG01102.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG01103.psv": [
+  {
+   "path": "cheat/PCSG01103.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG01113-v104-105.psv": [
+  {
+   "path": "PCSG01113.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSG01113.psv": [
+  {
+   "path": "db/PCSG01113.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG01116.psv": [
+  {
+   "path": "db/PCSG01116.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG01119.psv": [
+  {
+   "path": "cheat/PCSG01119.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG01121.psv": [
+  {
+   "path": "db/PCSG01121.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSG01121.psv",
+   "source": "psfiles-vitacheat"
+  },
+  {
+   "path": "PCSG01121.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSG01126.psv": [
+  {
+   "path": "db/PCSG01126.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG01128.psv": [
+  {
+   "path": "cheat/PCSG01128.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG01129.psv": [
+  {
+   "path": "cheat/PCSG01129.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG01136.psv": [
+  {
+   "path": "db/PCSG01136.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSG01136.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG01142.psv": [
+  {
+   "path": "db/PCSG01142.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG01163.psv": [
+  {
+   "path": "cheat/PCSG01163.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG01164.psv": [
+  {
+   "path": "cheat/PCSG01164.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG01179.psv": [
+  {
+   "path": "db/PCSG01179.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG01186.psv": [
+  {
+   "path": "db/PCSG01186.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG01195.psv": [
+  {
+   "path": "cheat/PCSG01195.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG01207.psv": [
+  {
+   "path": "db/PCSG01207.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG01223.psv": [
+  {
+   "path": "cheat/PCSG01223.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSG01246.psv": [
+  {
+   "path": "db/PCSG01246.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSG01246.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSG01246.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSG01256.psv": [
+  {
+   "path": "db/PCSG01256.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG01281.psv": [
+  {
+   "path": "db/PCSG01281.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSG01326.psv": [
+  {
+   "path": "cheat/PCSG01326.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH00003.psv": [
+  {
+   "path": "db/PCSH00003.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSH00003.psv",
+   "source": "vitacheat-nolberto82"
+  }
+ ],
+ "PCSH00019.psv": [
+  {
+   "path": "db/PCSH00019.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00021.psv": [
+  {
+   "path": "db/PCSH00021.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSH00021.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH00042.psv": [
+  {
+   "path": "db/PCSH00042.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00043.psv": [
+  {
+   "path": "cheat/PCSH00043.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH00044.psv": [
+  {
+   "path": "db/PCSH00044.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00050-v103.psv": [
+  {
+   "path": "PSV/PCSH00050.psv",
+   "source": "vita-cheats-402144456"
+  }
+ ],
+ "PCSH00050.psv": [
+  {
+   "path": "db/PCSH00050.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00052.psv": [
+  {
+   "path": "db/PCSH00052.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00054.psv": [
+  {
+   "path": "db/PCSH00054.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00058.psv": [
+  {
+   "path": "db/PCSH00058.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00070.psv": [
+  {
+   "path": "cheat/PCSH00070.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH00071.psv": [
+  {
+   "path": "db/PCSH00071.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSH00074.psv": [
+  {
+   "path": "db/PCSH00074.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00075.psv": [
+  {
+   "path": "db/PCSH00075.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00088.psv": [
+  {
+   "path": "db/PCSH00088.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00100.psv": [
+  {
+   "path": "cheat/PCSH00100.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH00101.psv": [
+  {
+   "path": "cheat/PCSH00101.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH00103.psv": [
+  {
+   "path": "db/PCSH00103.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00128.psv": [
+  {
+   "path": "db/PCSH00128.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00132.psv": [
+  {
+   "path": "db/PCSH00132.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00133.psv": [
+  {
+   "path": "db/PCSH00133.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00136.psv": [
+  {
+   "path": "db/PCSH00136.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00145.psv": [
+  {
+   "path": "db/PCSH00145.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00148.psv": [
+  {
+   "path": "db/PCSH00148.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00152.psv": [
+  {
+   "path": "db/PCSH00152.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "db/PCSH00152.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSH00164.psv": [
+  {
+   "path": "db/PCSH00164.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00173.psv": [
+  {
+   "path": "db/PCSH00173.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSH00173.psv",
+   "source": "vitacheat-database-shumnot"
+  }
+ ],
+ "PCSH00181.psv": [
+  {
+   "path": "db/PCSH00181.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00187.psv": [
+  {
+   "path": "db/PCSH00187.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00196.psv": [
+  {
+   "path": "db/PCSH00196.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00202.psv": [
+  {
+   "path": "db/PCSH00202.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00207.psv": [
+  {
+   "path": "db/PCSH00207.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00208.psv": [
+  {
+   "path": "cheat/PCSH00208.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH00218-other.psv": [
+  {
+   "path": "PSV/PCSH00218.psv",
+   "source": "vita-cheats-402144456"
+  }
+ ],
+ "PCSH00218.psv": [
+  {
+   "path": "db/PCSH00218.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "PCSH00218.psv",
+   "source": "vitacheat-database-shumnot"
+  }
+ ],
+ "PCSH00220.psv": [
+  {
+   "path": "db/PCSH00220.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00221.psv": [
+  {
+   "path": "db/PCSH00221.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00241.psv": [
+  {
+   "path": "db/PCSH00241.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00242-v100.psv": [
+  {
+   "path": "PCSH00242.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSH00242.psv": [
+  {
+   "path": "db/PCSH00242.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSH00242.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH00250.psv": [
+  {
+   "path": "cheat/PCSH00250.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH00253.psv": [
+  {
+   "path": "db/PCSH00253.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00261.psv": [
+  {
+   "path": "db/PCSH00261.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSH00261.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH00281.psv": [
+  {
+   "path": "cheat/PCSH00281.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH00291.psv": [
+  {
+   "path": "cheat/PCSH00291.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH00298.psv": [
+  {
+   "path": "db/PCSH00298.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00299.psv": [
+  {
+   "path": "db/PCSH00299.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSH00299.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH10001.psv": [
+  {
+   "path": "db/PCSH10001.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSH10001.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSH10001.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSH10004.psv": [
+  {
+   "path": "db/PCSH10004.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSH10004.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH10006.psv": [
+  {
+   "path": "db/PCSH10006.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSH10025.psv": [
+  {
+   "path": "db/PCSH10025.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10037.psv": [
+  {
+   "path": "db/PCSH10037.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10038.psv": [
+  {
+   "path": "db/PCSH10038.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10042.psv": [
+  {
+   "path": "db/PCSH10042.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSH10042.psv",
+   "source": "vita3k-patches"
+  },
+  {
+   "path": "db/PCSH10042.psv",
+   "source": "psfiles-vitacheat"
+  },
+  {
+   "path": "db/PCSH10042.psv",
+   "source": "vitacheat-nolberto82"
+  }
+ ],
+ "PCSH10049.psv": [
+  {
+   "path": "db/PCSH10049.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10059.psv": [
+  {
+   "path": "db/PCSH10059.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10060.psv": [
+  {
+   "path": "db/PCSH10060.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10065.psv": [
+  {
+   "path": "cheat/PCSH10065.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH10067.psv": [
+  {
+   "path": "db/PCSH10067.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10078.psv": [
+  {
+   "path": "db/PCSH10078.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10079.psv": [
+  {
+   "path": "db/PCSH10079.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10082.psv": [
+  {
+   "path": "db/PCSH10082.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10088.psv": [
+  {
+   "path": "db/PCSH10088.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSH10088.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH10089.psv": [
+  {
+   "path": "db/PCSH10089.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSH10089.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH10099-v100.psv": [
+  {
+   "path": "PCSH10099.psv",
+   "source": "psvita-cheat-files"
+  }
+ ],
+ "PCSH10099.psv": [
+  {
+   "path": "db/PCSH10099.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10100.psv": [
+  {
+   "path": "db/PCSH10100.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10121.psv": [
+  {
+   "path": "db/PCSH10121.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSH10121.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH10137.psv": [
+  {
+   "path": "db/PCSH10137.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10216.psv": [
+  {
+   "path": "db/PCSH10216.psv",
+   "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSH10227.psv": [
+  {
+   "path": "db/PCSH10227.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10250.psv": [
+  {
+   "path": "db/PCSH10250.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10310.psv": [
+  {
+   "path": "db/PCSH10310.psv",
+   "source": "vitacheat-db"
+  }
+ ],
+ "PCSH10315.psv": [
+  {
+   "path": "db/PCSH10315.psv",
+   "source": "vitacheat-db"
+  },
+  {
+   "path": "cheat/PCSH10315.psv",
+   "source": "vita3k-patches"
+  }
+ ],
+ "PCSH10316.psv": [
+  {
+   "path": "db/PCSH10316.psv",
+   "source": "vitacheat-db"
+  }
+ ]
+}

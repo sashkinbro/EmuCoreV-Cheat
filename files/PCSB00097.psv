@@ -1,3 +1,4 @@
+# Additional Authors: Retroboy
 # Title: Ninja Gaiden Sigma Plus
 # ID: PCSB00097 
 # Region: EU
@@ -323,3 +324,112 @@ $0200 82004678 3D010640
 
 _V0 BL V
 $0200 82004694 3D010640
+
+# --- added from Vita3K/vita3k-patches ---
+
+# --- Added from the GBAtemp VitaCheat/FinalCheat Database thread ---
+# Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/post-9272322
+_V0 Mega Jump 1
+$0000 81D5E006 00000000
+
+_V0 Titan Size
+$A200 81D5FE2B 80000040
+
+_V0 Kill Yourself
+$0200 81E37BB6 08A00000
+
+_V0 No Belly
+$0000 81D5FE94 00000001
+
+_V0 Climb to Moon [ON-L OFF-R] [Gym Codes below]
+$C201 00000001 00000100
+$0100 81D5FE40 0000000F
+$C201 00000001 00000200
+$0100 81D5FE40 0000000E
+
+# --- added from liuyingsong168/PSVita-Cheat-Files ---
+
+_V0 Infinite/Max Yellow Essence
+$0200 81E35530 000F423F
+
+_V0 Max Health Bar (This is the bar only)
+$0200 81E37BB5 A008A016
+
+_V0 Infinite Health (Use Max Health Bar)
+$0200 81E37BB6 16A016A0
+
+_V0 Infinite/Max Incendiary Shuriken
+$0000 81E35D54 00000063
+
+_V0 Infinite/Max Arrows
+$0000 81E35CFC 00000063
+
+_V0 Infinite/Max Explosive Arrows
+$0000 81E35DAC 00000063
+
+_V0 Infinite/Max APFSDS Cores
+$0000 81E35DA0 00000063
+
+_V0 Infinite/Max Smoke Bombs
+$0000 81E35DB4 00000063
+
+_V0 Infinite/Max Elixir of Spiritual Life
+$0000 81E35CCC 00000063
+
+_V0 Infinite/Max Great Spirit Elixir
+$0000 81E35CD0 00000063
+
+_V0 Infinite/Max Elixir of the Devil Way
+$0000 81E35D04 00000063
+
+_V0 Infinite/Max Great Devil Elixir
+$0000 81E35D30 00000063
+
+_V0 Infinite/Max Spirit of the Devils Jewel
+$0000 81E35D80 00000063
+
+_V0 Infinite/Max Life of the Gods Jewel
+$0000 81E35D90 00000063
+
+_V0 Instant Kill Bosses (Press L&R) [Note 1]
+$C203 00000001 00000300
+$0200 81E37DE4 00000000
+
+_V0 Dragon Sword
+$0200 81E35CB6 00030001
+
+_V0 Nunchaku
+$0200 81E35D1A 00050026
+
+_V0 War Hammer
+$0200 81E35D96 00020044
+
+_V0 Vigoorian Flail
+$0200 81E35D62 000200CA
+
+_V0 Unlabored Flawlessness
+$0200 81E35DB6 000100E1
+
+_V0 Dragon's Claw & Tiger's Fang
+$0200 81E35DBA 00030199
+
+_V0 Incendiary Shuriken
+$0200 81E35D52 00010008
+
+_V0 APFSDS Cores
+$0200 81E35DA6 00010029
+
+_V0 Windmill Shuriken
+$0200 81E35D3E 00080030
+
+_V0 Bow
+$0200 81E35CF6 0001008D
+
+_V0 Explosive Arrows
+$0200 81E35DAE 000100E2
+
+_V0 Strongbow
+$0200 81E35D9A 000100F8
+
+_V0 Smoke Bomb
+$0200 81E35DB2 00010165

@@ -106,3 +106,9 @@ $0000 8163FE68 00000063
 
 _V0 Zero Enemy Deck (Instant Win)
 $0000 81640B14 00000000
+
+# --- added from nolberto82/vitacheat ---
+
+_V0 255 All Card Packs
+$4001 83AE57E9 000000FF
+$006A 00000002 00000000

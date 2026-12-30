@@ -1,3 +1,4 @@
+# Additional Authors: Makein
 # Title: Demon Gaze
 # ID: PCSE00358 
 # Region: US
@@ -49,9 +50,7 @@ _V0 Zero Stock
 $B200 00000001 00000000
 $0000 002FBDAA 00000000
 
+# --- added from liuyingsong168/PSVita-Cheat-Files ---
 
-
-
-
-
-
+_V0 Set money to 999.999.999
+$0200 8121A6B8 3B9AC9FF

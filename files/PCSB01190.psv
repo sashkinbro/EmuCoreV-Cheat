@@ -41,9 +41,15 @@ $0000 855CF9C8 0000000A
 _V0 inf. Money 
 $0100 855BFDA0 000000C8
 
-_V0 max.Score [mini-game]
-$B200 00000001 00000000
-$0200 053BFCF4 0000FACE
 
 _V0 max.Score Micro-Wave
 $0000 855BF398 00000005
+
+# --- added from Vita3K/vita3k-patches ---
+
+# --- Added from the GBAtemp VitaCheat/FinalCheat Database thread ---
+# Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/post-9194538
+_V0 inf.Money [alt 2]
+$B200 00000001 00000000
+$0200 033BFDA0 0000AFFE
+$0200 0332E874 0000AFFE

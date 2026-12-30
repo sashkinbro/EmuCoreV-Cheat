@@ -1,3 +1,4 @@
+# Additional Authors: dask
 # Title: Need for Speed: Most Wanted
 # ID: PCSE00089
 # Region: US
@@ -380,5 +381,30 @@ $A100 816F571C 00004770
 _V0 -------------------
 $0000 00000000 00000000
 
+# --- added from liuyingsong168/PSVita-Cheat-Files ---
 
+_V0 Infinite nitro
+$A100 81175336 0000BF00
 
+_V0 Always 1st
+$A200 8120FFEE F397F0E5
+$A200 816F5720 64E12101
+$A200 816F5724 6CE16CA2
+$A100 816F5728 00004770
+
+_V0 Lowest Time
+$A200 811DFD5A BF00BF00
+
+_V0 Wanted Heat Always Low
+$A100 811B80EA 0000BF00
+$A200 811B80EC 0AECEDD6
+
+_V0 Fast Escape
+$A100 811BAE8C 0000BF00
+
+_V0 Never Caught
+$A100 811798EE 0000BF00
+
+_V0 Never Crash
+$A200 8137DEC8 E098BF00
+$A200 8137E184 E62ABF00
