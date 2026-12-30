@@ -5,11 +5,11 @@ Packs from ten more public repositories were compared with the catalog and joine
 | | Before | After |
 | --- | ---: | ---: |
 | Packs | 676 | 957 |
-| Usable cheat blocks | 7,917 | 14,838 |
+| Usable cheat blocks | 7,917 | 14,842 |
 
 - 379 packs did not change, 297 got more cheats, 281 are new. No pack was dropped.
 - `Vita3K/vita3k-patches` and `PSFiles/vitacheat` contain nearly everything the older collections have; those were used for games and game versions missing in both.
-- Not taken: 49 cheats with incomplete or unreadable code lines, 2 with an unknown operation, 6 nudity cheats, and 26 older codes of cheats the catalog already has.
+- Not taken: 49 cheats with incomplete or unreadable code lines, 2 with an unknown operation, and 26 older codes of cheats the catalog already has.
 - `rinCheat` (46 cheats, seven games) was rewritten to the .psv format. Its codes state no game version, so six of its games have a pack marked as unknown version; the four codes of Ninja Gaiden Sigma 2 Plus write to the same places as the 1.00 pack and stand in it.
 - `PCSB00503.psv` was not UTF-8 and is now.
 
