@@ -91,6 +91,15 @@
       "commit": "574e226ce9c5a2f3691b4c24a3ea11d5b1a3430a",
       "license": "Upstream terms; no license published for the cheat texts",
       "notes": "One code for PCSE00317."
+    },
+    {
+      "id": "rincheat",
+      "name": "rinCheat",
+      "author": "Rinnegatamante and the rinCheat contributors",
+      "url": "https://github.com/Rinnegatamante/rinCheat",
+      "commit": "d17fd2a7a542346e503afd9cd1df8c5e8bd33626",
+      "license": "GPL-3.0",
+      "notes": "The cheats_db/ folder: codes of seven games without a game version, rewritten from the rinCheat format to .psv."
     }
   ]
 }

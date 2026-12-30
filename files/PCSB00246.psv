@@ -1,0 +1,12 @@
+# Title: Hungry Giraffe
+# ID: PCSB00246
+# Region: EU
+# Version: Unknown
+# Code Author: Rinnegatamante and the rinCheat contributors
+# Source: https://github.com/Rinnegatamante/rinCheat
+
+_V0 99 Lives
+$0000 8128034C 00000063
+
+_V0 Many Calories
+$0200 81280360 00FFFFFF

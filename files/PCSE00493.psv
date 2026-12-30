@@ -1,0 +1,24 @@
+# Title: Switch Galaxy Ultra
+# ID: PCSE00493
+# Region: US
+# Version: Unknown
+# Code Author: Rinnegatamante and the rinCheat contributors
+# Source: https://github.com/Rinnegatamante/rinCheat
+
+_V0 9,999,999 Cash
+$0200 827BBA38 0098967F
+
+_V0 999 Tantalum
+$0100 827BBA3C 000003E7
+
+_V0 10 Yellow Barrier Passes
+$0000 827BBA4C 0000000A
+
+_V0 10 Green Barrier Passes
+$0000 827BBA44 0000000A
+
+_V0 10 Red Barrier Passes
+$0000 827BBA40 0000000A
+
+_V0 10 Blue Barrier Passes
+$0000 827BBA48 0000000A

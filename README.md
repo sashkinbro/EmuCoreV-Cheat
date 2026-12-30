@@ -52,8 +52,9 @@ How packs of the same game are joined:
 - Codes that the emulator cannot run (incomplete lines, unknown types) are not
   taken.
 
-None of the sources publishes a license for the cheat texts, so this catalog
-does not relicense them. It keeps the headers, author credits and source notes.
+The cheats of [rinCheat](https://github.com/Rinnegatamante/rinCheat) are under
+GPL-3.0. The other sources publish no license for the cheat texts, so this
+catalog does not relicense them. It keeps the headers, author credits and source notes.
 If a code author asks for a pack to be removed, it will be removed from `files/`
 and `cheats.json`.
 

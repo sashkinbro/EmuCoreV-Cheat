@@ -1,0 +1,69 @@
+# Title: Digimon Story: Cyber Sleuth
+# ID: PCSB00861
+# Region: EU
+# Version: Unknown
+# Code Author: Rinnegatamante and the rinCheat contributors
+# Source: https://github.com/Rinnegatamante/rinCheat
+
+_V0 99999999 Money
+$0200 8406F490 05F5E0FF
+
+_V0 x99 Usable Item Slot 1
+$0000 83F51934 00000063
+
+_V0 x99 Usable Item Slot 2
+$0000 83F51954 00000063
+
+_V0 x99 Usable Item Slot 3
+$0000 83F51974 00000063
+
+_V0 x99 Usable Item Slot 4
+$0000 83F51994 00000063
+
+_V0 x99 Usable Item Slot 5
+$0000 83F519B4 00000063
+
+_V0 x99 Usable Item Slot 6
+$0000 83F519D4 00000063
+
+_V0 x99 Usable Item Slot 7
+$0000 83F519F4 00000063
+
+_V0 x99 Usable Item Slot 8
+$0000 83F51A14 00000063
+
+_V0 x99 Usable Item Slot 9
+$0000 83F51A34 00000063
+
+_V0 x99 Usable Item Slot 10
+$0000 83F51A54 00000063
+
+_V0 x99 Usable Item Slot 11
+$0000 83F51A74 00000063
+
+_V0 x99 Usable Item Slot 12
+$0000 83F51A94 00000063
+
+_V0 x99 Usable Item Slot 13
+$0000 83F51AB4 00000063
+
+_V0 x99 Usable Item Slot 14
+$0000 83F51AD4 00000063
+
+_V0 x99 Usable Item Slot 15
+$0000 83F51AF4 00000063
+
+_V0 x99 Usable Item Slot 16
+$0000 83F51B14 00000063
+
+_V0 x99 Usable Item Slot 17
+$0000 83F51B34 00000063
+
+_V0 x99 Usable Item Slot 18
+$0000 83F51B54 00000063
+
+_V0 x99 Usable Item Slot 19
+$0000 83F51B74 00000063
+
+_V0 Brave Point A in Slot 1 (Auto Corrects)
+$0000 83F5192C 00000036

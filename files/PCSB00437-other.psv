@@ -1,0 +1,24 @@
+# Title: Duke Nukem 3D: Megaton Edition
+# ID: PCSB00437
+# Region: EU
+# Version: Unknown
+# Code Author: Rinnegatamante and the rinCheat contributors
+# Source: https://github.com/Rinnegatamante/rinCheat
+
+_V0 God mode
+$0000 82A37850 00000001
+
+_V0 No clipping (walk through walls)
+$0000 82A37857 00000001
+
+_V0 Throw cash with use button
+$0000 82A37852 00000001
+
+_V0 Disable graphics filtering
+$0000 81506BD8 00000000
+
+_V0 Disable graphics filtering (magnify)
+$0200 81506BB8 00002600
+
+_V0 Disable graphics filtering (minify)
+$0200 81506BB4 00002600

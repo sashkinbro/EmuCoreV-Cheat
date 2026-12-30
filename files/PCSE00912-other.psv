@@ -1,0 +1,25 @@
+# Title: Dragon Quest Builders
+# ID: PCSE00912
+# Region: US
+# Version: Unknown
+# Code Author: Rinnegatamante and the rinCheat contributors
+# Source: https://github.com/Rinnegatamante/rinCheat
+# English language only. The value and its size stood in the wrong order in the source and were put right.
+
+_V0 Slot 1 x50 (English Lang)
+$0000 84FCE2AA 00000032
+
+_V0 Slot 2 x50 (English Lang)
+$0000 84FCE2AE 00000032
+
+_V0 Slot 3 x50 (English Lang)
+$0000 84FCE2B2 00000032
+
+_V0 Slot 4 x50 (English Lang)
+$0000 84FCE2B6 00000032
+
+_V0 Slot 5 x50 (English Lang)
+$0000 84FCE2BA 00000032
+
+_V0 Slot 6 x50 (English Lang)
+$0000 84FCE2BE 00000032

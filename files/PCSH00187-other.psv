@@ -1,0 +1,9 @@
+# Title: Resident Evil Revelations 2
+# ID: PCSH00187
+# Region: Asia
+# Version: Unknown
+# Code Author: Rinnegatamante and the rinCheat contributors
+# Source: https://github.com/Rinnegatamante/rinCheat
+
+_V0 BP Max
+$0200 89528F10 0098967F

@@ -585,6 +585,12 @@
    "source": "vitacheat-db"
   }
  ],
+ "PCSB00246.psv": [
+  {
+   "path": "cheats_db/PCSB00246.txt",
+   "source": "rincheat"
+  }
+ ],
  "PCSB00264.psv": [
   {
    "path": "db/PCSB00264.psv",
@@ -617,6 +623,10 @@
   {
    "path": "PCSB00294.psv",
    "source": "psvita-cheat-files"
+  },
+  {
+   "path": "cheats_db/PCSB00294.txt",
+   "source": "rincheat"
   }
  ],
  "PCSB00296-v101.psv": [
@@ -971,6 +981,12 @@
   {
    "path": "cheat/PCSB00433.psv",
    "source": "vita3k-patches"
+  }
+ ],
+ "PCSB00437-other.psv": [
+  {
+   "path": "cheats_db/PCSB00437.txt",
+   "source": "rincheat"
   }
  ],
  "PCSB00437.psv": [
@@ -1809,6 +1825,12 @@
   {
    "path": "db/PCSB00859.psv",
    "source": "vitacheat-db"
+  }
+ ],
+ "PCSB00861-other.psv": [
+  {
+   "path": "cheats_db/PCSB00861.txt",
+   "source": "rincheat"
   }
  ],
  "PCSB00861.psv": [
@@ -3747,6 +3769,12 @@
    "source": "psfiles-vitacheat"
   }
  ],
+ "PCSE00493.psv": [
+  {
+   "path": "cheats_db/PCSE00493.txt",
+   "source": "rincheat"
+  }
+ ],
  "PCSE00503.psv": [
   {
    "path": "db/PCSE00503.psv",
@@ -4381,6 +4409,12 @@
   {
    "path": "db/PCSE00909.psv",
    "source": "psfiles-vitacheat"
+  }
+ ],
+ "PCSE00912-other.psv": [
+  {
+   "path": "cheats_db/PCSE00912.txt",
+   "source": "rincheat"
   }
  ],
  "PCSE00912.psv": [
@@ -6733,6 +6767,12 @@
   {
    "path": "db/PCSH00181.psv",
    "source": "vitacheat-db"
+  }
+ ],
+ "PCSH00187-other.psv": [
+  {
+   "path": "cheats_db/PCSH00187.txt",
+   "source": "rincheat"
   }
  ],
  "PCSH00187.psv": [

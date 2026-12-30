@@ -5,7 +5,9 @@ The .psv packs in files/ come from public VitaCheat/FinalCheat repositories.
 sources.json lists all of them with the exact commits; pack-sources.json says
 for every pack where its cheats were taken from.
 
-None of these repositories publishes a license for the cheat data it collects.
+The cheats of rinCheat (https://github.com/Rinnegatamante/rinCheat) are published
+under the GNU General Public License version 3; they were rewritten to the .psv
+format. The other repositories publish no license for the cheat data they collect.
 Therefore:
 
 - The catalog does not relicense the packs. It preserves their codes and
